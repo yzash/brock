@@ -1,0 +1,79 @@
+---
+import { addressLine, company } from '@bri/brand/company';
+import { PUBLIC_PORTAL_URL } from 'astro:env/client';
+import Mark from './Mark.astro';
+
+const columns = [
+  {
+    title: 'Products',
+    links: [
+      ['Minerals and Energy', '/minerals-and-energy/'],
+      ['Agriculture', '/agriculture/'],
+      ['All products', '/products/'],
+    ],
+  },
+  {
+    title: 'Company',
+    links: [
+      ['About', '/about/'],
+      ['Quality and Logistics', '/quality-and-logistics/'],
+      ['Contact', '/contact/'],
+    ],
+  },
+  {
+    title: 'Customers',
+    links: [
+      ['Customer login', PUBLIC_PORTAL_URL],
+      ['About the portal', '/customer-portal/'],
+      ['Privacy', '/privacy/'],
+      ['Terms', '/terms/'],
+    ],
+  },
+] as const;
+---
+
+<footer class="mt-24 bg-basalt text-white">
+  <div class="shell grid gap-12 py-16 lg:grid-cols-[1.3fr_2fr]">
+    <div>
+      <Mark class="size-12" />
+      <p class="mt-4 font-display text-3xl">{company.name}</p>
+      <address class="mt-6 space-y-2 text-[15px] text-white/80 not-italic">
+        <p><a class="underline underline-offset-4" href={`mailto:${company.email}`}>{company.email}</a></p>
+        {
+          company.phones.map(({ display, tel }) => (
+            <p>
+              <a class="underline underline-offset-4" href={`tel:${tel}`}>
+                {display}
+              </a>
+            </p>
+          ))
+        }
+        <p class="max-w-xs">{addressLine}</p>
+      </address>
+    </div>
+    <div class="grid grid-cols-2 gap-8 sm:grid-cols-3">
+      {
+        columns.map(({ title, links }) => (
+          <div>
+            <h2 class="text-sm text-white/70">{title}</h2>
+            <ul class="mt-3">
+              {links.map(([label, href]) => (
+                <li>
+                  <a class="inline-block py-1.5 underline-offset-4 hover:underline" {href}>
+                    {label}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </div>
+        ))
+      }
+    </div>
+  </div>
+  <div class="border-t border-white/15">
+    <div class="shell space-y-2 py-6 text-sm text-white/70">
+      <p>{company.nonAffiliation}</p>
+      <p>&copy; {new Date().getFullYear()} {company.legalName}</p>
+    </div>
+  </div>
+</footer>

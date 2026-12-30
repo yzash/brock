@@ -1,0 +1,95 @@
+{
+  "name": "Rock phosphate",
+  "division": "minerals",
+  "category": "Fertiliser minerals",
+  "art": "rock",
+  "order": 9,
+  "featured": false,
+  "published": false,
+  "summary": "Phosphate rock for fertiliser and phosphoric acid production.",
+  "origins": [
+    "India",
+    "Imported"
+  ],
+  "grades": [
+    {
+      "name": "Indian",
+      "specs": [
+        {
+          "parameter": "Phosphorus pentoxide (P2O5)",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Calcium oxide (CaO)",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Silica (SiO2)",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Iron and alumina (R2O3)",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Moisture",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Size",
+          "value": "TODO",
+          "method": "TODO"
+        }
+      ]
+    },
+    {
+      "name": "Imported",
+      "specs": [
+        {
+          "parameter": "Phosphorus pentoxide (P2O5)",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Calcium oxide (CaO)",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Silica (SiO2)",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Iron and alumina (R2O3)",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Moisture",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Size",
+          "value": "TODO",
+          "method": "TODO"
+        }
+      ]
+    }
+  ],
+  "packing": [
+    "TODO"
+  ],
+  "minimumOrder": "TODO",
+  "loadingPorts": [
+    "TODO"
+  ],
+  "hsCode": "2510",
+  "photos": []
+}

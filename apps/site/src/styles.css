@@ -1,0 +1,54 @@
+@import 'tailwindcss';
+@import '@bri/brand/theme.css';
+
+@layer base {
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+  p {
+    text-wrap: pretty;
+  }
+}
+
+@layer components {
+  .shell {
+    @apply mx-auto w-full max-w-6xl px-5 sm:px-8;
+  }
+  .display {
+    @apply font-display leading-[1.02] font-normal tracking-tight;
+  }
+  .eyebrow {
+    @apply text-sm font-medium text-slate;
+  }
+  .button-dark,
+  .button-light {
+    @apply inline-flex min-h-11 items-center justify-center rounded-full px-6 text-[15px] font-medium transition-colors;
+  }
+  .button-dark {
+    @apply bg-basalt text-white hover:bg-tide-deep;
+  }
+  .button-light {
+    @apply border border-basalt/20 bg-white/60 text-basalt hover:border-basalt;
+  }
+  .field {
+    @apply min-h-12 w-full rounded-input border border-slate/50 bg-white px-4 py-2.5 text-base text-basalt placeholder:text-slate focus:border-tide focus:outline-2 focus:outline-tide;
+  }
+  .prose-page {
+    @apply max-w-2xl text-[17px] leading-relaxed;
+  }
+  .prose-page h2 {
+    @apply mt-10 mb-3 font-display text-3xl;
+  }
+  .prose-page p,
+  .prose-page ul {
+    @apply mb-4;
+  }
+  .prose-page ul {
+    @apply list-disc pl-5;
+  }
+  .prose-page a {
+    @apply text-tide-deep underline;
+  }
+}

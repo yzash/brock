@@ -1,0 +1,104 @@
+{
+  "name": "Bauxite",
+  "division": "minerals",
+  "category": "Ores",
+  "art": "rock",
+  "order": 5,
+  "featured": true,
+  "published": false,
+  "summary": "Aluminium ore for alumina refining and for non-metallurgical uses such as cement, abrasives and refractories.",
+  "origins": [
+    "India"
+  ],
+  "grades": [
+    {
+      "name": "PG grade",
+      "specs": [
+        {
+          "parameter": "Alumina (Al2O3)",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Silica (SiO2)",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Iron oxide (Fe2O3)",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Titania (TiO2)",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Loss on ignition",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Moisture",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Size",
+          "value": "TODO",
+          "method": "TODO"
+        }
+      ]
+    },
+    {
+      "name": "Non-PG grade",
+      "specs": [
+        {
+          "parameter": "Alumina (Al2O3)",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Silica (SiO2)",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Iron oxide (Fe2O3)",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Titania (TiO2)",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Loss on ignition",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Moisture",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Size",
+          "value": "TODO",
+          "method": "TODO"
+        }
+      ]
+    }
+  ],
+  "packing": [
+    "TODO"
+  ],
+  "minimumOrder": "TODO",
+  "loadingPorts": [
+    "TODO"
+  ],
+  "hsCode": "2606",
+  "photos": []
+}

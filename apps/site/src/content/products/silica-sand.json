@@ -1,0 +1,84 @@
+{
+  "name": "Silica sand",
+  "division": "minerals",
+  "category": "Industrial minerals",
+  "art": "grain",
+  "order": 7,
+  "featured": false,
+  "published": false,
+  "summary": "Quartz sand for glass, foundry moulds, filtration and construction chemicals.",
+  "origins": [
+    "India"
+  ],
+  "grades": [
+    {
+      "name": "Raw",
+      "specs": [
+        {
+          "parameter": "Silica (SiO2)",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Iron oxide (Fe2O3)",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Alumina (Al2O3)",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Grain size distribution",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Moisture",
+          "value": "TODO",
+          "method": "TODO"
+        }
+      ]
+    },
+    {
+      "name": "Processed",
+      "specs": [
+        {
+          "parameter": "Silica (SiO2)",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Iron oxide (Fe2O3)",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Alumina (Al2O3)",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Grain size distribution",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Moisture",
+          "value": "TODO",
+          "method": "TODO"
+        }
+      ]
+    }
+  ],
+  "packing": [
+    "TODO"
+  ],
+  "minimumOrder": "TODO",
+  "loadingPorts": [
+    "TODO"
+  ],
+  "hsCode": "2505",
+  "photos": []
+}

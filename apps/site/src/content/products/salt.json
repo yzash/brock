@@ -1,0 +1,144 @@
+{
+  "name": "Salt",
+  "division": "minerals",
+  "category": "Industrial minerals",
+  "art": "crystal",
+  "order": 3,
+  "featured": true,
+  "published": false,
+  "summary": "Solar salt from India in raw and washed forms, for chemical plants, water treatment, de-icing and food use.",
+  "origins": [
+    "India"
+  ],
+  "grades": [
+    {
+      "name": "Raw",
+      "specs": [
+        {
+          "parameter": "Sodium chloride (NaCl)",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Moisture",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Calcium",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Magnesium",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Sulphate",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Insoluble matter",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Size",
+          "value": "TODO",
+          "method": "TODO"
+        }
+      ]
+    },
+    {
+      "name": "Washed, industrial",
+      "specs": [
+        {
+          "parameter": "Sodium chloride (NaCl)",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Moisture",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Calcium",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Magnesium",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Sulphate",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Insoluble matter",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Size",
+          "value": "TODO",
+          "method": "TODO"
+        }
+      ]
+    },
+    {
+      "name": "Washed, edible",
+      "specs": [
+        {
+          "parameter": "Sodium chloride (NaCl)",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Moisture",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Calcium",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Magnesium",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Sulphate",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Insoluble matter",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Size",
+          "value": "TODO",
+          "method": "TODO"
+        }
+      ]
+    }
+  ],
+  "packing": [
+    "TODO"
+  ],
+  "minimumOrder": "TODO",
+  "loadingPorts": [
+    "TODO"
+  ],
+  "hsCode": "2501",
+  "photos": []
+}

@@ -1,0 +1,59 @@
+{
+  "name": "Cumin seed",
+  "division": "agriculture",
+  "category": "Spices and seeds",
+  "art": "seed",
+  "order": 26,
+  "featured": true,
+  "published": false,
+  "summary": "Indian cumin, machine-cleaned or sortex-cleaned, with purity set to the destination market.",
+  "origins": [
+    "India"
+  ],
+  "grades": [
+    {
+      "name": "Export grade",
+      "specs": [
+        {
+          "parameter": "Purity",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Moisture",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Volatile oil",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Admixture",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Microbiology",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Pesticide residue limits",
+          "value": "TODO",
+          "method": "TODO"
+        }
+      ]
+    }
+  ],
+  "packing": [
+    "TODO"
+  ],
+  "minimumOrder": "TODO",
+  "loadingPorts": [
+    "TODO"
+  ],
+  "hsCode": "0909",
+  "photos": []
+}

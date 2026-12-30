@@ -1,0 +1,54 @@
+{
+  "name": "Buffalo ghee",
+  "division": "agriculture",
+  "category": "Dairy",
+  "art": "dairy",
+  "order": 37,
+  "featured": false,
+  "published": false,
+  "summary": "Clarified butter from buffalo milk, white in colour and rich in fat.",
+  "origins": [
+    "India"
+  ],
+  "grades": [
+    {
+      "name": "Standard",
+      "specs": [
+        {
+          "parameter": "Milk fat",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Moisture",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Free fatty acids",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Reichert-Meissl value",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Shelf life",
+          "value": "TODO",
+          "method": "TODO"
+        }
+      ]
+    }
+  ],
+  "packing": [
+    "TODO"
+  ],
+  "minimumOrder": "TODO",
+  "loadingPorts": [
+    "TODO"
+  ],
+  "hsCode": "0405",
+  "photos": []
+}

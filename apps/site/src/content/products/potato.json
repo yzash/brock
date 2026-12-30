@@ -1,0 +1,84 @@
+{
+  "name": "Potato",
+  "division": "agriculture",
+  "category": "Fresh produce",
+  "art": "fruit",
+  "order": 17,
+  "featured": false,
+  "published": false,
+  "summary": "Table and processing potatoes graded by size.",
+  "origins": [
+    "India"
+  ],
+  "grades": [
+    {
+      "name": "Table",
+      "specs": [
+        {
+          "parameter": "Size",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Skin and colour",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Moisture or curing",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Sprouting and defects",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Pesticide residue limits",
+          "value": "TODO",
+          "method": "TODO"
+        }
+      ]
+    },
+    {
+      "name": "Processing",
+      "specs": [
+        {
+          "parameter": "Size",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Skin and colour",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Moisture or curing",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Sprouting and defects",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Pesticide residue limits",
+          "value": "TODO",
+          "method": "TODO"
+        }
+      ]
+    }
+  ],
+  "packing": [
+    "TODO"
+  ],
+  "minimumOrder": "TODO",
+  "loadingPorts": [
+    "TODO"
+  ],
+  "hsCode": "0701",
+  "photos": []
+}

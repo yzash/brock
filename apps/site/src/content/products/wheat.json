@@ -1,0 +1,54 @@
+{
+  "name": "Wheat",
+  "division": "agriculture",
+  "category": "Grains and flours",
+  "art": "grain",
+  "order": 21,
+  "featured": false,
+  "published": false,
+  "summary": "Indian milling wheat for flour, semolina and food use, subject to the export policy in force at the time of order.",
+  "origins": [
+    "India"
+  ],
+  "grades": [
+    {
+      "name": "Milling grade",
+      "specs": [
+        {
+          "parameter": "Moisture",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Protein",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Foreign matter",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Broken or shrivelled grains",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Aflatoxin",
+          "value": "TODO",
+          "method": "TODO"
+        }
+      ]
+    }
+  ],
+  "packing": [
+    "TODO"
+  ],
+  "minimumOrder": "TODO",
+  "loadingPorts": [
+    "TODO"
+  ],
+  "hsCode": "1001",
+  "photos": []
+}

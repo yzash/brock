@@ -1,0 +1,84 @@
+{
+  "name": "Butter",
+  "division": "agriculture",
+  "category": "Dairy",
+  "art": "dairy",
+  "order": 38,
+  "featured": false,
+  "published": false,
+  "summary": "Salted and unsalted butter for retail and food service.",
+  "origins": [
+    "India"
+  ],
+  "grades": [
+    {
+      "name": "Salted",
+      "specs": [
+        {
+          "parameter": "Milk fat",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Moisture",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Salt",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Shelf life",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Storage temperature",
+          "value": "TODO",
+          "method": "TODO"
+        }
+      ]
+    },
+    {
+      "name": "Unsalted",
+      "specs": [
+        {
+          "parameter": "Milk fat",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Moisture",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Salt",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Shelf life",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Storage temperature",
+          "value": "TODO",
+          "method": "TODO"
+        }
+      ]
+    }
+  ],
+  "packing": [
+    "TODO"
+  ],
+  "minimumOrder": "TODO",
+  "loadingPorts": [
+    "TODO"
+  ],
+  "hsCode": "0405",
+  "photos": []
+}

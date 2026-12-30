@@ -1,0 +1,84 @@
+{
+  "name": "Groundnuts",
+  "division": "agriculture",
+  "category": "Oilseeds and nuts",
+  "art": "seed",
+  "order": 34,
+  "featured": true,
+  "published": false,
+  "summary": "Indian groundnut kernels in bold and Java types for snacks, butter and crushing.",
+  "origins": [
+    "India"
+  ],
+  "grades": [
+    {
+      "name": "Bold",
+      "specs": [
+        {
+          "parameter": "Count per ounce",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Moisture",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Aflatoxin",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Admixture",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Oil content",
+          "value": "TODO",
+          "method": "TODO"
+        }
+      ]
+    },
+    {
+      "name": "Java",
+      "specs": [
+        {
+          "parameter": "Count per ounce",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Moisture",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Aflatoxin",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Admixture",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Oil content",
+          "value": "TODO",
+          "method": "TODO"
+        }
+      ]
+    }
+  ],
+  "packing": [
+    "TODO"
+  ],
+  "minimumOrder": "TODO",
+  "loadingPorts": [
+    "TODO"
+  ],
+  "hsCode": "1202",
+  "photos": []
+}

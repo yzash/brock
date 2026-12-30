@@ -1,0 +1,59 @@
+{
+  "name": "Ball clay",
+  "division": "minerals",
+  "category": "Clays",
+  "art": "powder",
+  "order": 10,
+  "featured": false,
+  "published": false,
+  "summary": "Plastic, fine-grained clay that gives strength and workability to tiles, sanitaryware and tableware bodies.",
+  "origins": [
+    "India"
+  ],
+  "grades": [
+    {
+      "name": "Standard",
+      "specs": [
+        {
+          "parameter": "Alumina (Al2O3)",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Iron oxide (Fe2O3)",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Plasticity",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Fired colour",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Shrinkage",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Moisture",
+          "value": "TODO",
+          "method": "TODO"
+        }
+      ]
+    }
+  ],
+  "packing": [
+    "TODO"
+  ],
+  "minimumOrder": "TODO",
+  "loadingPorts": [
+    "TODO"
+  ],
+  "hsCode": "2508",
+  "photos": []
+}

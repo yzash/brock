@@ -1,0 +1,40 @@
+---
+import Base from '../layouts/Base.astro';
+import { type Division, divisions, getProducts } from '../lib/products';
+import PageHead from './PageHead.astro';
+import ProductCard from './ProductCard.astro';
+import QuoteBand from './QuoteBand.astro';
+
+interface Props {
+  division: Division;
+  title: string;
+  description: string;
+}
+const { division, title, description } = Astro.props;
+const products = await getProducts(division);
+const categories = [...new Set(products.map(({ data }) => data.category))];
+// Twelve minerals read well as one list. Agriculture is easier to scan by category.
+const groups =
+  division === 'minerals'
+    ? [{ name: null, items: products }]
+    : categories.map((name) => ({ name, items: products.filter(({ data }) => data.category === name) }));
+const wash = division === 'minerals' ? 'from-ember-tint to-turmeric-tint' : 'from-leaf-tint to-turmeric-tint';
+---
+
+<Base {title} {description} og={division}>
+  <PageHead {wash} intro={divisions[division].summary}><slot /></PageHead>
+  {
+    groups.map(({ name, items }) => (
+      <section class="shell mt-14">
+        {name && <h2 class="mb-6 font-display text-4xl">{name}</h2>}
+        <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+          {items.map((product) => (
+            <ProductCard {product} />
+          ))}
+        </div>
+      </section>
+    ))
+  }
+  <section class="shell mt-20 grid gap-8 md:grid-cols-2"><slot name="logistics" /></section>
+  <QuoteBand />
+</Base>

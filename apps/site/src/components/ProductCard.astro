@@ -1,0 +1,39 @@
+---
+import { Image } from 'astro:assets';
+import { divisions, hasPage, type Product } from '../lib/products';
+import ProductArt from './ProductArt.astro';
+
+interface Props {
+  product: Product;
+}
+const { product } = Astro.props;
+const { data } = product;
+const { deep } = divisions[data.division];
+// A product without its data yet still leads somewhere useful: the enquiry form.
+const href = hasPage(product) ? `/products/${product.id}/` : `/contact/?product=${product.id}`;
+const photo = data.photos[0];
+---
+
+<a {href} class="group flex flex-col overflow-hidden rounded-card border border-hairline bg-white">
+  {
+    photo ? (
+      <Image
+        src={photo.src}
+        alt={photo.alt}
+        widths={[320, 480, 720]}
+        sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
+        format="avif"
+        class="aspect-[8/5] w-full object-cover"
+      />
+    ) : (
+      <ProductArt kind={data.art} seed={product.id} division={data.division} class="aspect-[8/5] w-full" />
+    )
+  }
+  <div class="flex flex-1 flex-col p-5">
+    <h3 class="font-display text-[1.7rem] leading-tight group-hover:italic">{data.name}</h3>
+    <p class="mt-1.5 flex-1 text-[15px] leading-relaxed text-slate">{data.summary}</p>
+    <p class:list={['mt-4 text-[15px] font-medium underline-offset-4 group-hover:underline', deep]}>
+      {hasPage(product) ? 'Grades and specifications' : 'Ask for a quote'}
+    </p>
+  </div>
+</a>

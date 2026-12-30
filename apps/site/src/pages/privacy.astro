@@ -1,0 +1,47 @@
+---
+import { addressLine, company } from '@bri/brand/company';
+import PageHead from '../components/PageHead.astro';
+import Base from '../layouts/Base.astro';
+---
+
+<Base title="Privacy notice" description={`What personal information ${company.name} holds, why we hold it and how to ask about it.`}>
+  <PageHead>Privacy <em>notice</em></PageHead>
+  <div class="shell mt-12">
+    <div class="prose-page">
+      <p>This notice explains what {company.name}, {addressLine}, does with personal information.</p>
+      <h2>When you send an enquiry</h2>
+      <p>
+        We keep your name, company, country, email address, phone number and message so that we can answer you. We also record
+        the internet address the form was sent from, to stop abuse.
+      </p>
+      <h2>When you use the customer portal</h2>
+      <p>
+        We hold the name, email address and phone number of each person your company asks us to give access to. We record when
+        they sign in, which documents they download and any changes they make, so that both sides can see who did what.
+      </p>
+      <h2>Why we hold it</h2>
+      <p>To answer enquiries, to carry out our contracts with your company, to keep the portal secure and to meet our legal duties.</p>
+      <h2>Who else handles it</h2>
+      <p>
+        These companies process information on our behalf: Supabase (database and files), Cloudflare (website delivery and
+        bot protection) and Resend (email). The map on our contact page is served by OpenStreetMap. We do not sell personal
+        information or use it for advertising.
+      </p>
+      <h2>Cookies and analytics</h2>
+      <p>
+        This website sets no advertising or tracking cookies. Visits are counted with Cloudflare Web Analytics, which does not
+        use cookies. The portal stores your sign-in on your own device until you sign out.
+      </p>
+      <h2>How long we keep it</h2>
+      <p>
+        Shipping and invoice records are kept for as long as Indian tax and customs law requires. Portal accounts are closed
+        when your company asks us to, or when it stops trading with us.
+      </p>
+      <h2>Your choices</h2>
+      <p>
+        You can ask what we hold about you, or ask us to correct or delete it. Write to
+        <a href={`mailto:${company.email}`}>{company.email}</a>.
+      </p>
+    </div>
+  </div>
+</Base>

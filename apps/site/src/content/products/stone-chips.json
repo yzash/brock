@@ -1,0 +1,54 @@
+{
+  "name": "Stone chips (aggregates)",
+  "division": "minerals",
+  "category": "Construction",
+  "art": "rock",
+  "order": 2,
+  "featured": false,
+  "published": false,
+  "summary": "Crushed stone aggregates for concrete, asphalt and road base.",
+  "origins": [
+    "India"
+  ],
+  "grades": [
+    {
+      "name": "Sizes on request",
+      "specs": [
+        {
+          "parameter": "Size range",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Water absorption",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Aggregate crushing value",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Los Angeles abrasion",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Flakiness index",
+          "value": "TODO",
+          "method": "TODO"
+        }
+      ]
+    }
+  ],
+  "packing": [
+    "TODO"
+  ],
+  "minimumOrder": "TODO",
+  "loadingPorts": [
+    "TODO"
+  ],
+  "hsCode": "2517",
+  "photos": []
+}

@@ -1,0 +1,85 @@
+{
+  "name": "Ceramics, marble and tiles",
+  "division": "minerals",
+  "category": "Finished materials",
+  "art": "slab",
+  "order": 12,
+  "featured": false,
+  "published": false,
+  "summary": "Ceramic and vitrified tiles, marble slabs and cut stone from the producing districts of Gujarat and Rajasthan.",
+  "origins": [
+    "Gujarat, India",
+    "Rajasthan, India"
+  ],
+  "grades": [
+    {
+      "name": "Ceramic and vitrified tiles",
+      "specs": [
+        {
+          "parameter": "Size",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Thickness",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Finish",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Water absorption",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Breaking strength",
+          "value": "TODO",
+          "method": "TODO"
+        }
+      ]
+    },
+    {
+      "name": "Marble",
+      "specs": [
+        {
+          "parameter": "Size",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Thickness",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Finish",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Water absorption",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Breaking strength",
+          "value": "TODO",
+          "method": "TODO"
+        }
+      ]
+    }
+  ],
+  "packing": [
+    "TODO"
+  ],
+  "minimumOrder": "TODO",
+  "loadingPorts": [
+    "TODO"
+  ],
+  "hsCode": "6802, 6907",
+  "photos": []
+}

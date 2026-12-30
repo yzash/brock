@@ -1,0 +1,84 @@
+{
+  "name": "Green millet",
+  "division": "agriculture",
+  "category": "Grains and flours",
+  "art": "grain",
+  "order": 22,
+  "featured": false,
+  "published": false,
+  "summary": "Pearl millet (bajra) with its natural green colour, for food and feed.",
+  "origins": [
+    "India"
+  ],
+  "grades": [
+    {
+      "name": "Food grade",
+      "specs": [
+        {
+          "parameter": "Moisture",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Protein",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Foreign matter",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Broken or shrivelled grains",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Aflatoxin",
+          "value": "TODO",
+          "method": "TODO"
+        }
+      ]
+    },
+    {
+      "name": "Feed grade",
+      "specs": [
+        {
+          "parameter": "Moisture",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Protein",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Foreign matter",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Broken or shrivelled grains",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Aflatoxin",
+          "value": "TODO",
+          "method": "TODO"
+        }
+      ]
+    }
+  ],
+  "packing": [
+    "TODO"
+  ],
+  "minimumOrder": "TODO",
+  "loadingPorts": [
+    "TODO"
+  ],
+  "hsCode": "1008",
+  "photos": []
+}

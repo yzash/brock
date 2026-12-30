@@ -1,0 +1,44 @@
+---
+import PageHead from '../components/PageHead.astro';
+import QuoteBand from '../components/QuoteBand.astro';
+import Base from '../layouts/Base.astro';
+
+const steps = [
+  ['Specification', 'You tell us the grade, quantity, packing and destination. We reply with the specification we can supply and the test method behind each figure.'],
+  ['Inspection and sampling', 'Pre-shipment samples and third-party inspection can be written into the contract. The inspection company, the sampling method and who pays are agreed before the order is confirmed.'],
+  ['Packing and movement to port', 'Cargo is packed as agreed and moved by road or rail to the loading port. Bulk cargo is tracked by the quantity that has reached the port, container cargo by truck and lorry receipt.'],
+  ['Customs and loading', 'The Shipping Bill is filed and the let export order obtained. Containers are sealed and gated in, or the vessel is loaded and the draft survey completed.'],
+  ['Documents', 'You review the draft bill of lading online and approve it or send it back with a note. The final set follows with the certificates your country asks for.'],
+  ['Arrival', 'You see the ETA, every change to it and the reason, until the cargo is discharged or delivered.'],
+] as const;
+const documents = ['Commercial invoice', 'Packing list', 'Bill of lading', 'Certificate of origin', 'Phytosanitary certificate', 'Fumigation certificate', 'Quality or analysis certificate', 'Weight or draft survey report', 'Insurance certificate'];
+---
+
+<Base
+  title="Quality and Logistics"
+  description="How an order is handled: specification, inspection, packing, customs, loading, documents and arrival, with progress shown in the customer portal."
+>
+  <PageHead intro="Six stages from enquiry to arrival. Each one shows up in your portal as it happens.">
+    How an order <em>gets to you</em>
+  </PageHead>
+  <ol class="shell mt-16">
+    {
+      steps.map(([title, text], index) => (
+        <li class="grid gap-3 border-b border-hairline py-8 first:border-t sm:grid-cols-[5rem_1fr_1.6fr]">
+          <span class="text-4xl font-medium tracking-tight text-tide" aria-hidden="true">
+            {index + 1}
+          </span>
+          <h2 class="font-display text-3xl">{title}</h2>
+          <p class="leading-relaxed">{text}</p>
+        </li>
+      ))
+    }
+  </ol>
+  <section class="shell mt-20 grid gap-8 lg:grid-cols-[1fr_2fr]">
+    <h2 class="font-display text-4xl">Documents we handle</h2>
+    <ul class="grid gap-x-10 sm:grid-cols-2">
+      {documents.map((name) => <li class="border-b border-hairline py-3">{name}</li>)}
+    </ul>
+  </section>
+  <QuoteBand />
+</Base>

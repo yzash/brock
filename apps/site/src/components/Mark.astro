@@ -1,0 +1,8 @@
+---
+import mark from '@bri/brand/mark.svg?raw';
+interface Props {
+  class?: string;
+}
+---
+
+<span class:list={['block *:h-full *:w-full', Astro.props.class]} aria-hidden="true" set:html={mark} />

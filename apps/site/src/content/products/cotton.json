@@ -1,0 +1,84 @@
+{
+  "name": "Cotton",
+  "division": "agriculture",
+  "category": "Fibre",
+  "art": "fibre",
+  "order": 35,
+  "featured": false,
+  "published": false,
+  "summary": "Raw and processed Indian cotton for spinning mills.",
+  "origins": [
+    "India"
+  ],
+  "grades": [
+    {
+      "name": "Raw",
+      "specs": [
+        {
+          "parameter": "Staple length",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Micronaire",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Strength",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Trash content",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Moisture",
+          "value": "TODO",
+          "method": "TODO"
+        }
+      ]
+    },
+    {
+      "name": "Processed",
+      "specs": [
+        {
+          "parameter": "Staple length",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Micronaire",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Strength",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Trash content",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Moisture",
+          "value": "TODO",
+          "method": "TODO"
+        }
+      ]
+    }
+  ],
+  "packing": [
+    "TODO"
+  ],
+  "minimumOrder": "TODO",
+  "loadingPorts": [
+    "TODO"
+  ],
+  "hsCode": "5201, 5203",
+  "photos": []
+}

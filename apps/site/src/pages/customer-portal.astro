@@ -1,0 +1,66 @@
+---
+import { company } from '@bri/brand/company';
+import { Image } from 'astro:assets';
+import { PUBLIC_PORTAL_URL } from 'astro:env/client';
+import PageHead from '../components/PageHead.astro';
+import Base from '../layouts/Base.astro';
+
+// Screenshots of the portal with demo data. Regenerate with `pnpm screenshots`.
+const shots = import.meta.glob<{ default: ImageMetadata }>('../assets/portal/*.png', { eager: true });
+const shot = (name: string) => shots[`../assets/portal/${name}.png`]?.default;
+
+const features = [
+  { image: 'shipment', title: 'Follow each shipment', text: 'A timeline of milestones with dates, the current ETD and ETA, and a record of every change with the reason for it.' },
+  { image: 'documents', title: 'Find every document', text: 'Bills of lading, packing lists and certificates in one place. Approve a draft or send it back with a note.' },
+  { image: 'dashboard', title: 'See what needs you', text: 'Arrivals in the next 14 days, drafts waiting for approval and the amount outstanding, on one screen.' },
+];
+---
+
+<Base
+  title="Customer Portal"
+  description="A private login for importers: shipment milestones, ETA, vessel details, shipping documents and invoices at any hour."
+>
+  <PageHead
+    wash="from-tide-tint to-leaf-tint"
+    intro="Every importer who buys from us gets a private login. Your colleagues in purchasing, logistics and accounts can each have their own."
+  >
+    Your shipments, <em>at any hour</em>
+    <div slot="after" class="mt-8 flex flex-wrap gap-3">
+      <a class="button-dark" href={PUBLIC_PORTAL_URL}>Customer login</a>
+      <a class="button-light" href="/contact/">Ask for access</a>
+    </div>
+  </PageHead>
+  {
+    features.map(({ image, title, text }, index) => {
+      const src = shot(image);
+      return (
+        <section class="shell mt-20 grid items-center gap-10 lg:grid-cols-2">
+          <div class:list={[index % 2 && 'lg:order-2']}>
+            <h2 class="display text-4xl sm:text-5xl">{title}</h2>
+            <p class="mt-4 max-w-md text-lg leading-relaxed">{text}</p>
+          </div>
+          {src && (
+            <Image
+              src={src}
+              alt={`Portal screen with example data: ${title.toLowerCase()}`}
+              widths={[480, 800, 1200]}
+              sizes="(min-width: 1024px) 50vw, 100vw"
+              format="avif"
+              class="w-full rounded-card border border-hairline"
+            />
+          )}
+        </section>
+      );
+    })
+  }
+  <section class="shell mt-24">
+    <div class="rounded-card bg-tide-tint p-8 text-tide-deep sm:p-12">
+      <h2 class="font-display text-4xl">Private by design</h2>
+      <p class="mt-4 max-w-2xl text-lg leading-relaxed">
+        You see your own company's records and nobody else's. You choose your own password, and our staff never see it.
+        {company.name} does not announce changes of bank details by email. If you receive such a message, call us on
+        <a class="whitespace-nowrap underline" href={`tel:${company.phones[0].tel}`}>{company.phones[0].display}</a> before you pay.
+      </p>
+    </div>
+  </section>
+</Base>

@@ -1,0 +1,20 @@
+---
+/**
+ * Runs the Turnstile check for the portal's sign-in page inside a frame, so that the portal's own
+ * origin never loads a third-party script. It sends the token to the portal and to nobody else.
+ */
+---
+
+<!doctype html>
+<html lang="en-GB">
+  <head>
+    <meta charset="utf-8" />
+    <title>Security check</title>
+    <meta name="robots" content="noindex" />
+    <link rel="stylesheet" href="/verify.css" />
+  </head>
+  <body>
+    <div id="turnstile"></div>
+    <script src="../scripts/verify.ts"></script>
+  </body>
+</html>

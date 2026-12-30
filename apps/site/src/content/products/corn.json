@@ -1,0 +1,84 @@
+{
+  "name": "Corn (maize)",
+  "division": "agriculture",
+  "category": "Grains and flours",
+  "art": "grain",
+  "order": 23,
+  "featured": false,
+  "published": false,
+  "summary": "Yellow maize for feed, starch and food processing.",
+  "origins": [
+    "India"
+  ],
+  "grades": [
+    {
+      "name": "Feed grade",
+      "specs": [
+        {
+          "parameter": "Moisture",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Protein",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Foreign matter",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Broken or shrivelled grains",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Aflatoxin",
+          "value": "TODO",
+          "method": "TODO"
+        }
+      ]
+    },
+    {
+      "name": "Food grade",
+      "specs": [
+        {
+          "parameter": "Moisture",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Protein",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Foreign matter",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Broken or shrivelled grains",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Aflatoxin",
+          "value": "TODO",
+          "method": "TODO"
+        }
+      ]
+    }
+  ],
+  "packing": [
+    "TODO"
+  ],
+  "minimumOrder": "TODO",
+  "loadingPorts": [
+    "TODO"
+  ],
+  "hsCode": "1005",
+  "photos": []
+}

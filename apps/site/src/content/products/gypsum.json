@@ -1,0 +1,95 @@
+{
+  "name": "Gypsum",
+  "division": "minerals",
+  "category": "Industrial minerals",
+  "art": "crystal",
+  "order": 8,
+  "featured": false,
+  "published": false,
+  "summary": "Natural gypsum for cement, plaster, plasterboard and soil conditioning.",
+  "origins": [
+    "India",
+    "Imported"
+  ],
+  "grades": [
+    {
+      "name": "Indian",
+      "specs": [
+        {
+          "parameter": "Purity (CaSO4.2H2O)",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Combined water",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Free moisture",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Silica and insolubles",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Chloride",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Size",
+          "value": "TODO",
+          "method": "TODO"
+        }
+      ]
+    },
+    {
+      "name": "Imported",
+      "specs": [
+        {
+          "parameter": "Purity (CaSO4.2H2O)",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Combined water",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Free moisture",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Silica and insolubles",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Chloride",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Size",
+          "value": "TODO",
+          "method": "TODO"
+        }
+      ]
+    }
+  ],
+  "packing": [
+    "TODO"
+  ],
+  "minimumOrder": "TODO",
+  "loadingPorts": [
+    "TODO"
+  ],
+  "hsCode": "2520",
+  "photos": []
+}

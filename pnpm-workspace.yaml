@@ -2,3 +2,6 @@ packages:
   - apps/*
   - packages/*
   - e2e
+minimumReleaseAgeExclude:
+  - '@astrojs/runtime@0.1.7'
+  - astro@7.5.5

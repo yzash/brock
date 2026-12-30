@@ -1,0 +1,94 @@
+{
+  "name": "Red chilli",
+  "division": "agriculture",
+  "category": "Spices and seeds",
+  "art": "stalk",
+  "order": 33,
+  "featured": false,
+  "published": false,
+  "summary": "Dried red chilli, whole with or without stem, sold on colour and heat.",
+  "origins": [
+    "India"
+  ],
+  "grades": [
+    {
+      "name": "Whole",
+      "specs": [
+        {
+          "parameter": "Colour value (ASTA)",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Heat (SHU)",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Moisture",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Aflatoxin",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Admixture",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Pesticide residue limits",
+          "value": "TODO",
+          "method": "TODO"
+        }
+      ]
+    },
+    {
+      "name": "Powder",
+      "specs": [
+        {
+          "parameter": "Colour value (ASTA)",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Heat (SHU)",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Moisture",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Aflatoxin",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Admixture",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Pesticide residue limits",
+          "value": "TODO",
+          "method": "TODO"
+        }
+      ]
+    }
+  ],
+  "packing": [
+    "TODO"
+  ],
+  "minimumOrder": "TODO",
+  "loadingPorts": [
+    "TODO"
+  ],
+  "hsCode": "0904",
+  "photos": []
+}

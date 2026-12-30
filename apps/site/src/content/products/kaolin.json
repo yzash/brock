@@ -1,0 +1,94 @@
+{
+  "name": "Kaolin clay",
+  "division": "minerals",
+  "category": "Clays",
+  "art": "powder",
+  "order": 6,
+  "featured": false,
+  "published": false,
+  "summary": "White china clay for ceramics, paper, paint, rubber and fibreglass.",
+  "origins": [
+    "India"
+  ],
+  "grades": [
+    {
+      "name": "Raw",
+      "specs": [
+        {
+          "parameter": "Brightness",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Alumina (Al2O3)",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Iron oxide (Fe2O3)",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Residue on mesh",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Moisture",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "pH",
+          "value": "TODO",
+          "method": "TODO"
+        }
+      ]
+    },
+    {
+      "name": "Processed",
+      "specs": [
+        {
+          "parameter": "Brightness",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Alumina (Al2O3)",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Iron oxide (Fe2O3)",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Residue on mesh",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Moisture",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "pH",
+          "value": "TODO",
+          "method": "TODO"
+        }
+      ]
+    }
+  ],
+  "packing": [
+    "TODO"
+  ],
+  "minimumOrder": "TODO",
+  "loadingPorts": [
+    "TODO"
+  ],
+  "hsCode": "2507",
+  "photos": []
+}

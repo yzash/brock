@@ -1,0 +1,27 @@
+---
+import DivisionPage from '../components/DivisionPage.astro';
+---
+
+<DivisionPage
+  division="agriculture"
+  title="Agriculture"
+  description="Indian spices, sesame, grains, flours, groundnuts, cotton, ghee and fresh produce for importers, graded and packed to order."
+>
+  Grown in India, <em>graded for you.</em>
+  <Fragment slot="logistics">
+    <div>
+      <h2 class="font-display text-3xl">Packing</h2>
+      <p class="mt-3 leading-relaxed">
+        Spices, seeds and grains are packed in bags. Fresh produce is packed in cartons for refrigerated containers or air
+        freight. Private labels and pack sizes are agreed for each order.
+      </p>
+    </div>
+    <div>
+      <h2 class="font-display text-3xl">Season and residue limits</h2>
+      <p class="mt-3 leading-relaxed">
+        Tell us the destination country when you enquire. Residue limits, phytosanitary rules and harvest dates differ, and
+        they decide which lots are suitable.
+      </p>
+    </div>
+  </Fragment>
+</DivisionPage>

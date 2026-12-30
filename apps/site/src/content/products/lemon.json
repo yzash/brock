@@ -1,0 +1,54 @@
+{
+  "name": "Lemon",
+  "division": "agriculture",
+  "category": "Fresh produce",
+  "art": "fruit",
+  "order": 15,
+  "featured": false,
+  "published": false,
+  "summary": "Thin-skinned, juicy Indian lemons, graded by size.",
+  "origins": [
+    "India"
+  ],
+  "grades": [
+    {
+      "name": "Export grade",
+      "specs": [
+        {
+          "parameter": "Size or count",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Colour and maturity",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Brix or dry matter",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Storage temperature",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Pesticide residue limits",
+          "value": "TODO",
+          "method": "TODO"
+        }
+      ]
+    }
+  ],
+  "packing": [
+    "TODO"
+  ],
+  "minimumOrder": "TODO",
+  "loadingPorts": [
+    "TODO"
+  ],
+  "hsCode": "0805",
+  "photos": []
+}

@@ -1,0 +1,69 @@
+---
+import { addressLine, company } from '@bri/brand/company';
+import PageHead from '../components/PageHead.astro';
+import QuoteBand from '../components/QuoteBand.astro';
+import Base from '../layouts/Base.astro';
+import { facts } from '../lib/facts';
+---
+
+<Base
+  title="About us"
+  description={`${company.name} has traded minerals and agricultural products since ${company.foundedYear}, led by ${company.ceo} from Gandhidham, Gujarat.`}
+>
+  <PageHead
+    wash="from-turmeric-tint to-ember-tint"
+    intro={`${company.name} is a trading company in Gandhidham, Gujarat. We source minerals and farm products in India, and some minerals from abroad, for importers and industrial buyers.`}
+  >
+    Taken from the earth, <em>traded with care.</em>
+  </PageHead>
+  <section class="shell mt-16 grid gap-10 lg:grid-cols-[1fr_2fr]">
+    <h2 class="font-display text-4xl">Since {company.foundedYear}</h2>
+    <ol class="border-l border-basalt/25">
+      {
+        facts.timeline.map(({ year, title, text }) => (
+          <li class="relative pb-10 pl-8 last:pb-0">
+            <span class="absolute top-3 -left-[5px] size-[9px] rounded-full bg-ember" />
+            <p class="text-4xl font-medium tracking-tight">{year}</p>
+            <h3 class="mt-1 text-lg font-medium">{title}</h3>
+            <p class="mt-1 max-w-lg leading-relaxed text-slate">{text}</p>
+          </li>
+        ))
+      }
+    </ol>
+  </section>
+  <section class="shell mt-20 grid gap-10 lg:grid-cols-[1fr_2fr]">
+    <h2 class="font-display text-4xl">Leadership</h2>
+    <div>
+      <p class="font-display text-3xl">{company.ceo}</p>
+      <p class="mt-1 text-slate">Chief Executive Officer</p>
+      {facts.ceoProfile && <p class="mt-4 max-w-lg leading-relaxed">{facts.ceoProfile}</p>}
+    </div>
+  </section>
+  <section class="shell mt-20 grid gap-10 lg:grid-cols-[1fr_2fr]">
+    <h2 class="font-display text-4xl">How we source</h2>
+    <p class="max-w-2xl text-lg leading-relaxed">
+      Gujarat and Rajasthan hold much of India's salt, bentonite, bauxite, gypsum and stone, and the spice and oilseed
+      markets of Gujarat are among the country's largest. Being close to both, and to the ports of the Gulf of Kutch, lets us
+      match a buyer's specification to a source and move the cargo a short distance to the ship.
+    </p>
+  </section>
+  <section class="shell mt-20 grid gap-10 lg:grid-cols-[1fr_2fr]">
+    <h2 class="font-display text-4xl">{facts.registrations.length > 0 ? 'Registrations' : 'Office'}</h2>
+    <div>
+      {
+        facts.registrations.length > 0 && (
+          <ul class="mb-8 divide-y divide-hairline border-y border-hairline">
+            {facts.registrations.map(({ name, number }) => (
+              <li class="flex justify-between gap-6 py-3">
+                <span>{name}</span>
+                <span class="font-mono text-slate">{number}</span>
+              </li>
+            ))}
+          </ul>
+        )
+      }
+      <p class="max-w-md text-lg leading-relaxed">{addressLine}</p>
+    </div>
+  </section>
+  <QuoteBand />
+</Base>

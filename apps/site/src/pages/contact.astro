@@ -1,0 +1,55 @@
+---
+import { addressLine, company, whatsappLink } from '@bri/brand/company';
+import EnquiryForm from '../components/EnquiryForm.astro';
+import PageHead from '../components/PageHead.astro';
+import Base from '../layouts/Base.astro';
+---
+
+<Base
+  title="Contact us for a quote"
+  description={`Request a quote for minerals or agricultural products from ${company.name}. Email, phone, WhatsApp and office address in Gandhidham, Gujarat.`}
+>
+  <PageHead wash="from-turmeric-tint to-leaf-tint" intro="Send the details you have. We will come back to you on the rest.">
+    Request <em>a quote</em>
+  </PageHead>
+  <div class="shell mt-14 grid gap-16 lg:grid-cols-[1.6fr_1fr]">
+    <EnquiryForm />
+    <aside class="space-y-8">
+      <div>
+        <h2 class="font-display text-3xl">Talk to us</h2>
+        <address class="mt-4 space-y-3 not-italic">
+          <p><a class="underline underline-offset-4" href={`mailto:${company.email}`}>{company.email}</a></p>
+          {
+            company.phones.map(({ display, tel }) => (
+              <p>
+                <a class="underline underline-offset-4" href={`tel:${tel}`}>{display}</a>
+              </p>
+            ))
+          }
+          <p>
+            <a class="underline underline-offset-4" target="_blank" rel="noopener" href={whatsappLink('Hello, I would like a quote.')}
+              >Message us on WhatsApp</a
+            >
+          </p>
+        </address>
+      </div>
+      <div>
+        <h2 class="font-display text-3xl">Visit</h2>
+        <p class="mt-4 max-w-xs leading-relaxed">{addressLine}</p>
+        <iframe
+          class="mt-4 aspect-[4/3] w-full rounded-card border border-hairline"
+          title="Map of Adipur and Gandhidham"
+          loading="lazy"
+          src="https://www.openstreetmap.org/export/embed.html?bbox=70.03%2C23.03%2C70.16%2C23.12&layer=mapnik"></iframe>
+        <p class="mt-2">
+          <a
+            class="underline underline-offset-4"
+            target="_blank"
+            rel="noopener"
+            href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(addressLine)}`}>Get directions</a
+          >
+        </p>
+      </div>
+    </aside>
+  </div>
+</Base>

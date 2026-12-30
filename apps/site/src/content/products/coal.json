@@ -1,0 +1,228 @@
+{
+  "name": "Coal",
+  "division": "minerals",
+  "category": "Energy",
+  "art": "rock",
+  "order": 1,
+  "featured": true,
+  "published": false,
+  "summary": "Thermal coal for power stations, cement kilns and industrial boilers, offered by origin so that buyers can match calorific value and ash to their plant.",
+  "origins": [
+    "India",
+    "United States",
+    "Russia",
+    "South Africa and other African origins",
+    "Indonesia"
+  ],
+  "grades": [
+    {
+      "name": "Indian domestic",
+      "specs": [
+        {
+          "parameter": "Gross calorific value",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Total moisture",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Ash",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Volatile matter",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Fixed carbon",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Total sulphur",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Size",
+          "value": "TODO",
+          "method": "TODO"
+        }
+      ]
+    },
+    {
+      "name": "US",
+      "specs": [
+        {
+          "parameter": "Gross calorific value",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Total moisture",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Ash",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Volatile matter",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Fixed carbon",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Total sulphur",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Size",
+          "value": "TODO",
+          "method": "TODO"
+        }
+      ]
+    },
+    {
+      "name": "Russian",
+      "specs": [
+        {
+          "parameter": "Gross calorific value",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Total moisture",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Ash",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Volatile matter",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Fixed carbon",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Total sulphur",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Size",
+          "value": "TODO",
+          "method": "TODO"
+        }
+      ]
+    },
+    {
+      "name": "African",
+      "specs": [
+        {
+          "parameter": "Gross calorific value",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Total moisture",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Ash",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Volatile matter",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Fixed carbon",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Total sulphur",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Size",
+          "value": "TODO",
+          "method": "TODO"
+        }
+      ]
+    },
+    {
+      "name": "Indonesian",
+      "specs": [
+        {
+          "parameter": "Gross calorific value",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Total moisture",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Ash",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Volatile matter",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Fixed carbon",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Total sulphur",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Size",
+          "value": "TODO",
+          "method": "TODO"
+        }
+      ]
+    }
+  ],
+  "packing": [
+    "TODO"
+  ],
+  "minimumOrder": "TODO",
+  "loadingPorts": [
+    "TODO"
+  ],
+  "hsCode": "2701",
+  "photos": []
+}

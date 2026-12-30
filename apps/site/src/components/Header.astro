@@ -1,0 +1,60 @@
+---
+import { company } from '@bri/brand/company';
+import { PUBLIC_PORTAL_URL } from 'astro:env/client';
+import Mark from './Mark.astro';
+
+const links = [
+  { href: '/products/', label: 'Products' },
+  { href: '/about/', label: 'About' },
+  { href: '/quality-and-logistics/', label: 'Quality and Logistics' },
+  { href: '/contact/', label: 'Contact' },
+];
+const current = (href: string) => (Astro.url.pathname.startsWith(href) ? 'page' : undefined);
+---
+
+<header class="relative z-20 border-b border-hairline bg-paper">
+  <div class="shell flex h-18 items-center justify-between gap-6">
+    <a href="/" class="flex items-center gap-2.5" aria-label={`${company.name}, home`}>
+      <Mark class="size-9" />
+      <span class="font-display text-2xl leading-none whitespace-nowrap">{company.name}</span>
+    </a>
+    <nav aria-label="Main" class="hidden items-center gap-7 text-[15px] lg:flex">
+      {
+        links.map(({ href, label }) => (
+          <a
+            {href}
+            aria-current={current(href)}
+            class="py-2 underline-offset-8 hover:underline aria-[current=page]:underline"
+          >
+            {label}
+          </a>
+        ))
+      }
+      <a href={PUBLIC_PORTAL_URL} class="button-dark">Customer login</a>
+    </nav>
+    <details class="group lg:hidden">
+      <summary
+        class="flex min-h-11 cursor-pointer list-none items-center rounded-full border border-basalt/20 px-5 text-[15px] font-medium [&::-webkit-details-marker]:hidden"
+      >
+        <span class="group-open:hidden">Menu</span><span class="hidden group-open:inline">Close</span>
+      </summary>
+      <nav
+        aria-label="Main"
+        class="absolute inset-x-0 top-full flex flex-col border-b border-hairline bg-paper px-5 pb-6"
+      >
+        {
+          links.map(({ href, label }) => (
+            <a
+              {href}
+              aria-current={current(href)}
+              class="border-b border-hairline py-4 font-display text-2xl aria-[current=page]:italic"
+            >
+              {label}
+            </a>
+          ))
+        }
+        <a href={PUBLIC_PORTAL_URL} class="button-dark mt-5">Customer login</a>
+      </nav>
+    </details>
+  </div>
+</header>

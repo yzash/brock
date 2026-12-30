@@ -1,0 +1,54 @@
+{
+  "name": "Drumstick (moringa pods)",
+  "division": "agriculture",
+  "category": "Fresh produce",
+  "art": "stalk",
+  "order": 18,
+  "featured": false,
+  "published": false,
+  "summary": "Fresh moringa pods, sorted by length and packed for air freight.",
+  "origins": [
+    "India"
+  ],
+  "grades": [
+    {
+      "name": "Export grade",
+      "specs": [
+        {
+          "parameter": "Length",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Colour",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Maturity",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Storage temperature",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Pesticide residue limits",
+          "value": "TODO",
+          "method": "TODO"
+        }
+      ]
+    }
+  ],
+  "packing": [
+    "TODO"
+  ],
+  "minimumOrder": "TODO",
+  "loadingPorts": [
+    "TODO"
+  ],
+  "hsCode": "0709",
+  "photos": []
+}

@@ -1,0 +1,59 @@
+{
+  "name": "Feldspar",
+  "division": "minerals",
+  "category": "Ceramic minerals",
+  "art": "crystal",
+  "order": 11,
+  "featured": false,
+  "published": false,
+  "summary": "Potash and soda feldspar used as a flux in ceramics and glass.",
+  "origins": [
+    "India"
+  ],
+  "grades": [
+    {
+      "name": "Standard",
+      "specs": [
+        {
+          "parameter": "Potassium oxide (K2O)",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Sodium oxide (Na2O)",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Alumina (Al2O3)",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Iron oxide (Fe2O3)",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Fired whiteness",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Mesh size",
+          "value": "TODO",
+          "method": "TODO"
+        }
+      ]
+    }
+  ],
+  "packing": [
+    "TODO"
+  ],
+  "minimumOrder": "TODO",
+  "loadingPorts": [
+    "TODO"
+  ],
+  "hsCode": "2529",
+  "photos": []
+}

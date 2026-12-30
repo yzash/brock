@@ -1,0 +1,72 @@
+---
+import { company } from '@bri/brand/company';
+import { divisions, getProducts } from '../lib/products';
+
+const products = await getProducts();
+---
+
+<form id="enquiry" novalidate class="space-y-6">
+  <div class="grid gap-6 sm:grid-cols-2">
+    <label class="block"><span class="mb-1.5 block font-medium">Your name</span><input class="field" name="name" autocomplete="name" required maxlength="120" /></label>
+    <label class="block"><span class="mb-1.5 block font-medium">Company</span><input class="field" name="company" autocomplete="organization" required maxlength="200" /></label>
+    <label class="block"><span class="mb-1.5 block font-medium">Country</span><input class="field" name="country" autocomplete="country-name" required maxlength="80" /></label>
+    <label class="block"><span class="mb-1.5 block font-medium">Email</span><input class="field" name="email" type="email" autocomplete="email" required maxlength="254" /></label>
+    <label class="block"><span class="mb-1.5 block font-medium">Phone or WhatsApp <span class="font-normal text-slate">(optional)</span></span><input class="field" name="phone" type="tel" autocomplete="tel" maxlength="40" /></label>
+    <label class="block"><span class="mb-1.5 block font-medium">Destination port <span class="font-normal text-slate">(optional)</span></span><input class="field" name="destination_port" maxlength="120" /></label>
+  </div>
+
+  <fieldset>
+    <legend class="mb-1.5 font-medium">Products</legend>
+    <div class="max-h-72 overflow-y-auto rounded-input border border-slate/50 bg-white p-4" tabindex="0" role="group" aria-label="Choose products">
+      {
+        Object.entries(divisions).map(([key, { name }]) => (
+          <>
+            <p class="mt-4 mb-1 text-sm text-slate first:mt-0">{name}</p>
+            <div class="grid sm:grid-cols-2">
+              {products
+                .filter(({ data }) => data.division === key)
+                .map(({ id, data }) => (
+                  <label class="flex min-h-10 items-center gap-3">
+                    <input type="checkbox" name="products" value={data.name} data-slug={id} class="size-5 accent-tide" />
+                    {data.name}
+                  </label>
+                ))}
+            </div>
+          </>
+        ))
+      }
+    </div>
+  </fieldset>
+
+  <div class="grid grid-cols-[1fr_9rem] gap-4 sm:max-w-md">
+    <label class="block"><span class="mb-1.5 block font-medium">Quantity <span class="font-normal text-slate">(optional)</span></span><input class="field" name="quantity" type="number" inputmode="decimal" min="0.001" step="any" /></label>
+    <label class="block">
+      <span class="mb-1.5 block font-medium">Unit</span>
+      <select class="field" name="quantity_unit">
+        {['MT', 'kg', 'Containers', 'Sq m', 'Bales'].map((unit) => <option>{unit}</option>)}
+      </select>
+    </label>
+  </div>
+  <label class="block"><span class="mb-1.5 block font-medium">Message <span class="font-normal text-slate">(optional)</span></span><textarea class="field min-h-32" name="message" maxlength="4000"></textarea></label>
+
+  <div class="absolute -left-[9999px]" aria-hidden="true">
+    <label>Leave this empty<input name="website" tabindex="-1" autocomplete="off" /></label>
+  </div>
+
+  <div id="turnstile"></div>
+  <p id="enquiry-error" role="alert" class="hidden rounded-input bg-danger-tint p-4 text-danger-deep"></p>
+  <button class="button-dark w-full sm:w-auto">Send enquiry</button>
+  <p class="text-sm text-slate">
+    We use these details to answer your enquiry. See the <a class="underline" href="/privacy/">privacy notice</a>.
+  </p>
+  <noscript>
+    <p>This form needs JavaScript. You can email us at {company.email} instead.</p>
+  </noscript>
+</form>
+<div id="enquiry-done" tabindex="-1" class="hidden rounded-card bg-leaf-tint p-8 text-leaf-deep sm:p-12">
+  <h2 class="font-display text-4xl">Thank you. <em>We have it.</em></h2>
+  <p class="mt-4 max-w-md text-lg leading-relaxed">
+    A confirmation is on its way to your inbox. Our team will reply with grades, packing and pricing.
+  </p>
+</div>
+<script src="../scripts/enquiry.ts"></script>

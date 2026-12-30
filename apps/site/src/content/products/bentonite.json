@@ -1,0 +1,94 @@
+{
+  "name": "Bentonite",
+  "division": "minerals",
+  "category": "Clays",
+  "art": "powder",
+  "order": 4,
+  "featured": true,
+  "published": false,
+  "summary": "Swelling clay for drilling fluids, foundry sand, iron ore pelletising, civil engineering and absorbents.",
+  "origins": [
+    "India"
+  ],
+  "grades": [
+    {
+      "name": "Raw lumps",
+      "specs": [
+        {
+          "parameter": "Swelling index",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Moisture",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Montmorillonite content",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Liquid limit",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Mesh size",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "pH",
+          "value": "TODO",
+          "method": "TODO"
+        }
+      ]
+    },
+    {
+      "name": "Processed powder",
+      "specs": [
+        {
+          "parameter": "Swelling index",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Moisture",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Montmorillonite content",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Liquid limit",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Mesh size",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "pH",
+          "value": "TODO",
+          "method": "TODO"
+        }
+      ]
+    }
+  ],
+  "packing": [
+    "TODO"
+  ],
+  "minimumOrder": "TODO",
+  "loadingPorts": [
+    "TODO"
+  ],
+  "hsCode": "2508",
+  "photos": []
+}

@@ -1,0 +1,37 @@
+---
+import PageHead from '../../components/PageHead.astro';
+import ProductCard from '../../components/ProductCard.astro';
+import QuoteBand from '../../components/QuoteBand.astro';
+import Base from '../../layouts/Base.astro';
+import { divisions, getProducts } from '../../lib/products';
+
+const products = await getProducts();
+---
+
+<Base
+  title="Products"
+  description="Every mineral and agricultural product we supply, with grades, specifications, packing and minimum order."
+>
+  <PageHead wash="from-ember-tint to-leaf-tint" intro="Choose a product for its grades and specifications, or ask us for a quote.">
+    Everything <em>we supply</em>
+    <nav slot="after" aria-label="Divisions" class="mt-8 flex flex-wrap gap-3">
+      <a class="button-light" href="#minerals">Minerals and Energy</a>
+      <a class="button-light" href="#agriculture">Agriculture</a>
+    </nav>
+  </PageHead>
+  {
+    Object.entries(divisions).map(([key, { name }]) => (
+      <section id={key} class="shell mt-16 scroll-mt-6">
+        <h2 class="mb-6 font-display text-4xl sm:text-5xl">{name}</h2>
+        <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+          {products
+            .filter(({ data }) => data.division === key)
+            .map((product) => (
+              <ProductCard {product} />
+            ))}
+        </div>
+      </section>
+    ))
+  }
+  <QuoteBand />
+</Base>

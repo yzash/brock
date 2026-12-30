@@ -1,0 +1,54 @@
+{
+  "name": "Mango",
+  "division": "agriculture",
+  "category": "Fresh produce",
+  "art": "fruit",
+  "order": 14,
+  "featured": true,
+  "published": false,
+  "summary": "Indian mango in season, picked at the right maturity for the length of the journey.",
+  "origins": [
+    "India"
+  ],
+  "grades": [
+    {
+      "name": "Export grade",
+      "specs": [
+        {
+          "parameter": "Size or count",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Colour and maturity",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Brix or dry matter",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Storage temperature",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Pesticide residue limits",
+          "value": "TODO",
+          "method": "TODO"
+        }
+      ]
+    }
+  ],
+  "packing": [
+    "TODO"
+  ],
+  "minimumOrder": "TODO",
+  "loadingPorts": [
+    "TODO"
+  ],
+  "hsCode": "0804",
+  "photos": []
+}

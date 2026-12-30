@@ -1,0 +1,144 @@
+{
+  "name": "Flour",
+  "division": "agriculture",
+  "category": "Grains and flours",
+  "art": "powder",
+  "order": 24,
+  "featured": false,
+  "published": false,
+  "summary": "Milled flours including wheat, millet, maize and gram, packed to order.",
+  "origins": [
+    "India"
+  ],
+  "grades": [
+    {
+      "name": "Wheat",
+      "specs": [
+        {
+          "parameter": "Moisture",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Ash",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Protein",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Gluten",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Granulation",
+          "value": "TODO",
+          "method": "TODO"
+        }
+      ]
+    },
+    {
+      "name": "Millet",
+      "specs": [
+        {
+          "parameter": "Moisture",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Ash",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Protein",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Gluten",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Granulation",
+          "value": "TODO",
+          "method": "TODO"
+        }
+      ]
+    },
+    {
+      "name": "Maize",
+      "specs": [
+        {
+          "parameter": "Moisture",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Ash",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Protein",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Gluten",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Granulation",
+          "value": "TODO",
+          "method": "TODO"
+        }
+      ]
+    },
+    {
+      "name": "Gram",
+      "specs": [
+        {
+          "parameter": "Moisture",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Ash",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Protein",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Gluten",
+          "value": "TODO",
+          "method": "TODO"
+        },
+        {
+          "parameter": "Granulation",
+          "value": "TODO",
+          "method": "TODO"
+        }
+      ]
+    }
+  ],
+  "packing": [
+    "TODO"
+  ],
+  "minimumOrder": "TODO",
+  "loadingPorts": [
+    "TODO"
+  ],
+  "hsCode": "1101, 1102",
+  "photos": []
+}

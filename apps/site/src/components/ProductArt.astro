@@ -1,0 +1,20 @@
+---
+import { texture } from '../lib/art';
+import { type Division, divisions } from '../lib/products';
+
+/** Drawn texture that stands in for a photograph. Decorative, so hidden from screen readers. */
+interface Props {
+  kind: string;
+  seed: string;
+  division: Division;
+  class?: string;
+}
+const { kind, seed, division, class: className } = Astro.props;
+const { tint, fill } = divisions[division];
+const deep = division === 'minerals' ? 'fill-ember-deep' : 'fill-leaf-deep';
+const tones = [fill, deep, 'fill-white'];
+---
+
+<svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" class:list={[tint, className]} aria-hidden="true">
+  {texture(kind, seed).map(({ d, opacity, tone }) => <path {d} opacity={opacity.toFixed(2)} class={tones[tone]} />)}
+</svg>
