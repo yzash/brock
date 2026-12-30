@@ -22,9 +22,11 @@
     "db:reset": "supabase db reset && node scripts/seed-demo-files.mjs",
     "db:types": "supabase gen types typescript --local > apps/portal/src/lib/database.types.ts",
     "test:db": "supabase test db",
-    "test:e2e": "playwright test -c e2e"
+    "test:e2e": "playwright test -c e2e",
+    "screenshots": "playwright test -c e2e/screenshots.config.ts"
   },
   "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
     "@eslint/js": "^10.0.1",
     "@playwright/test": "1.63.0",
     "@supabase/supabase-js": "^2.121.0",

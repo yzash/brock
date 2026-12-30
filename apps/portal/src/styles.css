@@ -1,0 +1,19 @@
+@import 'tailwindcss';
+@import '@bri/brand/theme.css';
+
+@layer base {
+  html {
+    scrollbar-gutter: stable;
+  }
+  dialog::backdrop {
+    background: color-mix(in srgb, var(--color-basalt) 45%, transparent);
+  }
+}
+@layer components {
+  .field {
+    @apply min-h-11 w-full rounded-input border border-slate/50 bg-white px-3.5 py-2 text-base disabled:bg-hairline/50 disabled:text-slate;
+  }
+  .link {
+    @apply font-medium text-tide-deep underline underline-offset-4;
+  }
+}
