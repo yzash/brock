@@ -1,0 +1,81 @@
+name: Deploy
+
+# A push to main goes to staging. Production is deployed by hand from the Actions tab, and the
+# "production" environment in GitHub should require an approval.
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      environment:
+        type: choice
+        options: [staging, production]
+        default: staging
+
+permissions:
+  contents: read
+
+concurrency:
+  group: deploy-${{ inputs.environment || 'staging' }}
+  cancel-in-progress: false
+
+jobs:
+  ci:
+    uses: ./.github/workflows/ci.yml
+
+  deploy:
+    needs: ci
+    # Skipped until the accounts exist. Set the repository variable DEPLOY_ENABLED to true to start.
+    if: vars.DEPLOY_ENABLED == 'true' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    environment: ${{ inputs.environment || 'staging' }}
+    env:
+      TARGET: ${{ inputs.environment || 'staging' }}
+      SUPABASE_ACCESS_TOKEN: ${{ secrets.SUPABASE_ACCESS_TOKEN }}
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: ./.github/actions/setup
+
+      # Both apps are built before anything is changed, so a failed build deploys nothing.
+      - name: Build the website
+        run: pnpm --filter @bri/site build
+        env:
+          SITE_ENV: ${{ env.TARGET }}
+          PUBLIC_SUPABASE_URL: ${{ vars.SUPABASE_URL }}
+          PUBLIC_SUPABASE_PUBLISHABLE_KEY: ${{ vars.SUPABASE_PUBLISHABLE_KEY }}
+          PUBLIC_TURNSTILE_SITE_KEY: ${{ vars.TURNSTILE_SITE_KEY }}
+          PUBLIC_PORTAL_URL: ${{ vars.PORTAL_URL }}
+          PUBLIC_CF_ANALYTICS_TOKEN: ${{ vars.CF_ANALYTICS_TOKEN }}
+      - name: Build the portal
+        run: pnpm --filter @bri/portal build
+        env:
+          VITE_SUPABASE_URL: ${{ vars.SUPABASE_URL }}
+          VITE_SUPABASE_PUBLISHABLE_KEY: ${{ vars.SUPABASE_PUBLISHABLE_KEY }}
+          VITE_TURNSTILE_FRAME_URL: ${{ vars.SITE_URL }}/verify/
+          VITE_SENTRY_DSN: ${{ vars.SENTRY_DSN }}
+          VITE_STORAGE_LIMIT_MB: ${{ vars.STORAGE_LIMIT_MB }}
+
+      - name: Migrate the database
+        run: pnpm exec supabase db push --remote="$DATABASE_URL" --yes
+        env:
+          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+      - name: Deploy the Edge Functions
+        run: pnpm exec supabase functions deploy --project-ref "${{ vars.SUPABASE_PROJECT_REF }}" --use-api
+
+      - name: Deploy the website
+        run: npx --yes wrangler@4.177.0 deploy --name "black-rock-india-site${{ env.TARGET == 'staging' && '-staging' || '' }}"
+        working-directory: apps/site
+      - name: Deploy the portal
+        run: npx --yes wrangler@4.177.0 deploy --name "black-rock-india-portal${{ env.TARGET == 'staging' && '-staging' || '' }}"
+        working-directory: apps/portal
+
+      - name: Check that everything answers
+        run: node scripts/monitor.mjs
+        env:
+          SITE_URL: ${{ vars.SITE_URL }}
+          PORTAL_URL: ${{ vars.PORTAL_URL }}
+          SUPABASE_URL: ${{ vars.SUPABASE_URL }}
+          SUPABASE_PUBLISHABLE_KEY: ${{ vars.SUPABASE_PUBLISHABLE_KEY }}

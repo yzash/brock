@@ -1,0 +1,64 @@
+name: Backup
+
+# Every night: the production database. Every Sunday: document files not copied before.
+# Both go to S3-compatible storage with a provider other than Supabase.
+on:
+  schedule:
+    - cron: '23 20 * * *' # 01:53 in India
+  workflow_dispatch:
+    inputs:
+      files:
+        description: Copy the document files too
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+
+concurrency:
+  group: backup
+
+jobs:
+  backup:
+    if: vars.BACKUPS_ENABLED == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    # A separate environment, because the production one waits for an approval.
+    environment: backup
+    env:
+      AWS_ACCESS_KEY_ID: ${{ secrets.BACKUP_ACCESS_KEY_ID }}
+      AWS_SECRET_ACCESS_KEY: ${{ secrets.BACKUP_SECRET_ACCESS_KEY }}
+      AWS_DEFAULT_REGION: ${{ vars.BACKUP_REGION || 'auto' }}
+      AWS_ENDPOINT_URL_S3: ${{ vars.BACKUP_ENDPOINT }}
+      BUCKET: ${{ vars.BACKUP_BUCKET }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: ./.github/actions/setup
+
+      - name: Back up the database
+        env:
+          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+          BACKUP_PASSPHRASE: ${{ secrets.BACKUP_PASSPHRASE }}
+        run: |
+          file="$(date -u +%Y-%m-%d-%H%M).sql.gz.gpg"
+          scripts/backup-database.sh "$RUNNER_TEMP/$file"
+          aws s3 cp "$RUNNER_TEMP/$file" "s3://$BUCKET/database/$file"
+          aws s3api head-object --bucket "$BUCKET" --key "database/$file"
+
+      - name: Choose whether to copy the files
+        id: files
+        run: |
+          if [[ "${{ inputs.files }}" == true || ( "${{ github.event_name }}" == schedule && "$(date -u +%u)" == 7 ) ]]; then
+            echo "copy=true" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Copy new document files
+        if: steps.files.outputs.copy == 'true'
+        env:
+          SUPABASE_URL: ${{ vars.SUPABASE_URL }}
+          SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
+        run: |
+          mkdir -p "$RUNNER_TEMP/files"
+          aws s3api list-objects-v2 --bucket "$BUCKET" --prefix files/ --query 'Contents[].Key' --output json \
+            | jq -r '.[]? | ltrimstr("files/")' > "$RUNNER_TEMP/copied.txt"
+          node scripts/files.mjs download "$RUNNER_TEMP/files" "$RUNNER_TEMP/copied.txt"
+          aws s3 cp --recursive "$RUNNER_TEMP/files" "s3://$BUCKET/files/"

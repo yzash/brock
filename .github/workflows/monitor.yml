@@ -1,0 +1,40 @@
+name: Monitor
+
+# Hourly for production, and every two days for staging so that its Free plan project is not paused.
+# A failed run emails the people who watch the repository. See "Monitoring" in docs/RUNBOOK.md.
+on:
+  schedule:
+    - cron: '17 * * * *'
+    - cron: '41 5 */2 * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  production:
+    if: vars.MONITOR_PRODUCTION == 'true' && github.event.schedule != '41 5 */2 * *'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - run: node scripts/monitor.mjs
+        env:
+          SITE_URL: ${{ vars.PRODUCTION_SITE_URL }}
+          PORTAL_URL: ${{ vars.PRODUCTION_PORTAL_URL }}
+          SUPABASE_URL: ${{ vars.PRODUCTION_SUPABASE_URL }}
+          SUPABASE_PUBLISHABLE_KEY: ${{ vars.PRODUCTION_SUPABASE_PUBLISHABLE_KEY }}
+
+  staging:
+    if: vars.MONITOR_STAGING == 'true' && github.event.schedule != '17 * * * *'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    environment: staging
+    steps:
+      - uses: actions/checkout@v7
+      - run: node scripts/monitor.mjs
+        env:
+          SITE_URL: ${{ vars.SITE_URL }}
+          PORTAL_URL: ${{ vars.PORTAL_URL }}
+          SUPABASE_URL: ${{ vars.SUPABASE_URL }}
+          SUPABASE_PUBLISHABLE_KEY: ${{ vars.SUPABASE_PUBLISHABLE_KEY }}

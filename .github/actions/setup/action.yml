@@ -1,0 +1,12 @@
+name: Set up Node and install packages
+description: Uses the Node and pnpm versions the repository names
+runs:
+  using: composite
+  steps:
+    - uses: actions/setup-node@v7
+      with:
+        node-version: 22
+    - run: npm install --global "$(node -p "require('./package.json').packageManager")"
+      shell: bash
+    - run: pnpm install --frozen-lockfile
+      shell: bash
