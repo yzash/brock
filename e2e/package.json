@@ -1,0 +1,8 @@
+{
+  "name": "@bri/e2e",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@bri/brand": "workspace:*"
+  }
+}
