@@ -22,19 +22,21 @@ const wash = division === 'minerals' ? 'from-ember-tint to-turmeric-tint' : 'fro
 ---
 
 <Base {title} {description} og={division}>
-  <PageHead {wash} intro={divisions[division].summary}><slot /></PageHead>
-  {
-    groups.map(({ name, items }) => (
-      <section class="shell mt-14">
-        {name && <h2 class="mb-6 font-display text-4xl">{name}</h2>}
-        <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-          {items.map((product) => (
-            <ProductCard {product} />
-          ))}
-        </div>
-      </section>
-    ))
-  }
-  <section class="shell mt-20 grid gap-8 md:grid-cols-2"><slot name="logistics" /></section>
+  <PageHead {wash} intro={divisions[division].summary}>
+    <slot />
+  </PageHead>
+  {groups.map(({ name, items }) => (
+    <section class="shell mt-14">
+      {name && <h2 class="mb-6 font-display text-4xl">{name}</h2>}
+      <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+        {items.map((product) => (
+          <ProductCard {product} />
+        ))}
+      </div>
+    </section>
+  ))}
+  <section class="shell mt-20 grid gap-8 md:grid-cols-2">
+    <slot name="logistics" />
+  </section>
   <QuoteBand />
 </Base>

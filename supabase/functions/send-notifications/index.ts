@@ -41,10 +41,7 @@ export default {
 
       const { data: templates } = await admin.from('email_templates').select('event, subject, intro');
       const shipmentIds = [...new Set(rows.flatMap((row) => row.shipment_id ?? []))];
-      const { data: shipments } = await admin
-        .from('shipments')
-        .select('id, reference')
-        .in('id', shipmentIds);
+      const { data: shipments } = await admin.from('shipments').select('id, reference').in('id', shipmentIds);
       const references = new Map((shipments ?? []).map((s) => [s.id as string, s.reference as string]));
 
       let sent = 0;

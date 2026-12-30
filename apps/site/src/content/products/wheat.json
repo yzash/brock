@@ -7,9 +7,7 @@
   "featured": false,
   "published": false,
   "summary": "Indian milling wheat for flour, semolina and food use, subject to the export policy in force at the time of order.",
-  "origins": [
-    "India"
-  ],
+  "origins": ["India"],
   "grades": [
     {
       "name": "Milling grade",
@@ -42,13 +40,9 @@
       ]
     }
   ],
-  "packing": [
-    "TODO"
-  ],
+  "packing": ["TODO"],
   "minimumOrder": "TODO",
-  "loadingPorts": [
-    "TODO"
-  ],
+  "loadingPorts": ["TODO"],
   "hsCode": "1001",
   "photos": []
 }

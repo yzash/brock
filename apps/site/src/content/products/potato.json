@@ -7,9 +7,7 @@
   "featured": false,
   "published": false,
   "summary": "Table and processing potatoes graded by size.",
-  "origins": [
-    "India"
-  ],
+  "origins": ["India"],
   "grades": [
     {
       "name": "Table",
@@ -72,13 +70,9 @@
       ]
     }
   ],
-  "packing": [
-    "TODO"
-  ],
+  "packing": ["TODO"],
   "minimumOrder": "TODO",
-  "loadingPorts": [
-    "TODO"
-  ],
+  "loadingPorts": ["TODO"],
   "hsCode": "0701",
   "photos": []
 }

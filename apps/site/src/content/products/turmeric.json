@@ -7,9 +7,7 @@
   "featured": true,
   "published": false,
   "summary": "Turmeric fingers and powder, sold on curcumin content and colour.",
-  "origins": [
-    "India"
-  ],
+  "origins": ["India"],
   "grades": [
     {
       "name": "Whole",
@@ -82,13 +80,9 @@
       ]
     }
   ],
-  "packing": [
-    "TODO"
-  ],
+  "packing": ["TODO"],
   "minimumOrder": "TODO",
-  "loadingPorts": [
-    "TODO"
-  ],
+  "loadingPorts": ["TODO"],
   "hsCode": "0910",
   "photos": []
 }

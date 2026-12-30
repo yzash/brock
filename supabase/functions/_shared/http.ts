@@ -60,8 +60,7 @@ export function callerClient(req: Request, ctx: SupabaseContext) {
  * caller, so it is only the fallback for local work.
  */
 export function clientIp(req: Request): string | null {
-  const ip =
-    req.headers.get('cf-connecting-ip') ?? req.headers.get('x-forwarded-for')?.split(',')[0]?.trim();
+  const ip = req.headers.get('cf-connecting-ip') ?? req.headers.get('x-forwarded-for')?.split(',')[0]?.trim();
   return ip && /^[0-9a-f.:]+$/i.test(ip) ? ip : null;
 }
 

@@ -7,9 +7,7 @@
   "featured": true,
   "published": false,
   "summary": "Solar salt from India in raw and washed forms, for chemical plants, water treatment, de-icing and food use.",
-  "origins": [
-    "India"
-  ],
+  "origins": ["India"],
   "grades": [
     {
       "name": "Raw",
@@ -132,13 +130,9 @@
       ]
     }
   ],
-  "packing": [
-    "TODO"
-  ],
+  "packing": ["TODO"],
   "minimumOrder": "TODO",
-  "loadingPorts": [
-    "TODO"
-  ],
+  "loadingPorts": ["TODO"],
   "hsCode": "2501",
   "photos": []
 }

@@ -7,9 +7,7 @@
   "featured": false,
   "published": false,
   "summary": "White china clay for ceramics, paper, paint, rubber and fibreglass.",
-  "origins": [
-    "India"
-  ],
+  "origins": ["India"],
   "grades": [
     {
       "name": "Raw",
@@ -82,13 +80,9 @@
       ]
     }
   ],
-  "packing": [
-    "TODO"
-  ],
+  "packing": ["TODO"],
   "minimumOrder": "TODO",
-  "loadingPorts": [
-    "TODO"
-  ],
+  "loadingPorts": ["TODO"],
   "hsCode": "2507",
   "photos": []
 }

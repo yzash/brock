@@ -7,9 +7,7 @@
   "featured": true,
   "published": false,
   "summary": "Indian groundnut kernels in bold and Java types for snacks, butter and crushing.",
-  "origins": [
-    "India"
-  ],
+  "origins": ["India"],
   "grades": [
     {
       "name": "Bold",
@@ -72,13 +70,9 @@
       ]
     }
   ],
-  "packing": [
-    "TODO"
-  ],
+  "packing": ["TODO"],
   "minimumOrder": "TODO",
-  "loadingPorts": [
-    "TODO"
-  ],
+  "loadingPorts": ["TODO"],
   "hsCode": "1202",
   "photos": []
 }

@@ -7,13 +7,7 @@
   "featured": true,
   "published": false,
   "summary": "Thermal coal for power stations, cement kilns and industrial boilers, offered by origin so that buyers can match calorific value and ash to their plant.",
-  "origins": [
-    "India",
-    "United States",
-    "Russia",
-    "South Africa and other African origins",
-    "Indonesia"
-  ],
+  "origins": ["India", "United States", "Russia", "South Africa and other African origins", "Indonesia"],
   "grades": [
     {
       "name": "Indian domestic",
@@ -216,13 +210,9 @@
       ]
     }
   ],
-  "packing": [
-    "TODO"
-  ],
+  "packing": ["TODO"],
   "minimumOrder": "TODO",
-  "loadingPorts": [
-    "TODO"
-  ],
+  "loadingPorts": ["TODO"],
   "hsCode": "2701",
   "photos": []
 }

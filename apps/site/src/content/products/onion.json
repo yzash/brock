@@ -7,9 +7,7 @@
   "featured": false,
   "published": false,
   "summary": "Cured red onion graded by bulb size for wholesale and food processing.",
-  "origins": [
-    "India"
-  ],
+  "origins": ["India"],
   "grades": [
     {
       "name": "Export grade",
@@ -42,13 +40,9 @@
       ]
     }
   ],
-  "packing": [
-    "TODO"
-  ],
+  "packing": ["TODO"],
   "minimumOrder": "TODO",
-  "loadingPorts": [
-    "TODO"
-  ],
+  "loadingPorts": ["TODO"],
   "hsCode": "0703",
   "photos": []
 }

@@ -11,7 +11,9 @@ const { eyebrow, intro, wash = 'from-tide-tint via-paper to-leaf-tint' } = Astro
 <section class:list={['bg-linear-to-br', wash]}>
   <div class="shell py-16 sm:py-24">
     {eyebrow && <p class="eyebrow">{eyebrow}</p>}
-    <h1 class="display mt-3 max-w-4xl text-5xl sm:text-7xl"><slot /></h1>
+    <h1 class="display mt-3 max-w-4xl text-5xl sm:text-7xl">
+      <slot />
+    </h1>
     {intro && <p class="mt-6 max-w-2xl text-lg leading-relaxed">{intro}</p>}
     <slot name="after" />
   </div>

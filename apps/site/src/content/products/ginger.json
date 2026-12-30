@@ -7,9 +7,7 @@
   "featured": false,
   "published": false,
   "summary": "Fresh and cured ginger rhizomes, washed and graded.",
-  "origins": [
-    "India"
-  ],
+  "origins": ["India"],
   "grades": [
     {
       "name": "Export grade",
@@ -42,13 +40,9 @@
       ]
     }
   ],
-  "packing": [
-    "TODO"
-  ],
+  "packing": ["TODO"],
   "minimumOrder": "TODO",
-  "loadingPorts": [
-    "TODO"
-  ],
+  "loadingPorts": ["TODO"],
   "hsCode": "0910",
   "photos": []
 }

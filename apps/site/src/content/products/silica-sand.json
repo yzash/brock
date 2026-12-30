@@ -7,9 +7,7 @@
   "featured": false,
   "published": false,
   "summary": "Quartz sand for glass, foundry moulds, filtration and construction chemicals.",
-  "origins": [
-    "India"
-  ],
+  "origins": ["India"],
   "grades": [
     {
       "name": "Raw",
@@ -72,13 +70,9 @@
       ]
     }
   ],
-  "packing": [
-    "TODO"
-  ],
+  "packing": ["TODO"],
   "minimumOrder": "TODO",
-  "loadingPorts": [
-    "TODO"
-  ],
+  "loadingPorts": ["TODO"],
   "hsCode": "2505",
   "photos": []
 }

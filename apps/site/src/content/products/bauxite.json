@@ -7,9 +7,7 @@
   "featured": true,
   "published": false,
   "summary": "Aluminium ore for alumina refining and for non-metallurgical uses such as cement, abrasives and refractories.",
-  "origins": [
-    "India"
-  ],
+  "origins": ["India"],
   "grades": [
     {
       "name": "PG grade",
@@ -92,13 +90,9 @@
       ]
     }
   ],
-  "packing": [
-    "TODO"
-  ],
+  "packing": ["TODO"],
   "minimumOrder": "TODO",
-  "loadingPorts": [
-    "TODO"
-  ],
+  "loadingPorts": ["TODO"],
   "hsCode": "2606",
   "photos": []
 }

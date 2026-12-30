@@ -7,9 +7,7 @@
   "featured": false,
   "published": false,
   "summary": "Whole coriander seed graded by colour and splits.",
-  "origins": [
-    "India"
-  ],
+  "origins": ["India"],
   "grades": [
     {
       "name": "Export grade",
@@ -47,13 +45,9 @@
       ]
     }
   ],
-  "packing": [
-    "TODO"
-  ],
+  "packing": ["TODO"],
   "minimumOrder": "TODO",
-  "loadingPorts": [
-    "TODO"
-  ],
+  "loadingPorts": ["TODO"],
   "hsCode": "0909",
   "photos": []
 }

@@ -7,9 +7,7 @@
   "featured": false,
   "published": false,
   "summary": "Crushed stone aggregates for concrete, asphalt and road base.",
-  "origins": [
-    "India"
-  ],
+  "origins": ["India"],
   "grades": [
     {
       "name": "Sizes on request",
@@ -42,13 +40,9 @@
       ]
     }
   ],
-  "packing": [
-    "TODO"
-  ],
+  "packing": ["TODO"],
   "minimumOrder": "TODO",
-  "loadingPorts": [
-    "TODO"
-  ],
+  "loadingPorts": ["TODO"],
   "hsCode": "2517",
   "photos": []
 }

@@ -7,9 +7,7 @@
   "featured": false,
   "published": false,
   "summary": "Salted and unsalted butter for retail and food service.",
-  "origins": [
-    "India"
-  ],
+  "origins": ["India"],
   "grades": [
     {
       "name": "Salted",
@@ -72,13 +70,9 @@
       ]
     }
   ],
-  "packing": [
-    "TODO"
-  ],
+  "packing": ["TODO"],
   "minimumOrder": "TODO",
-  "loadingPorts": [
-    "TODO"
-  ],
+  "loadingPorts": ["TODO"],
   "hsCode": "0405",
   "photos": []
 }

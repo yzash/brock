@@ -4,21 +4,28 @@ import PageHead from '../components/PageHead.astro';
 import Base from '../layouts/Base.astro';
 ---
 
-<Base title="Website terms" description={`Terms for using the ${company.name} website and customer portal, including our non-affiliation statement.`}>
-  <PageHead>Website <em>terms</em></PageHead>
+<Base
+  title="Website terms"
+  description={`Terms for using the ${company.name} website and customer portal, including our non-affiliation statement.`}
+>
+  <PageHead>
+    Website <em>terms</em>
+  </PageHead>
   <div class="shell mt-12">
     <div class="prose-page">
       <h2>About this website</h2>
       <p>
-        This website describes the products and services of {company.name}. Nothing on it is an offer to sell. Grades,
-        specifications, prices and delivery dates are agreed in a signed contract, and the contract prevails over this website.
+        This website describes the products and services of {company.name}. Nothing on it is an offer to sell.
+        Grades, specifications, prices and delivery dates are agreed in a signed contract, and the contract
+        prevails over this website.
       </p>
       <h2>Not affiliated with BlackRock, Inc.</h2>
       <p>{company.nonAffiliation} We do not offer investments, funds or financial advice.</p>
       <h2>Customer portal</h2>
       <p>
-        Portal accounts are personal. Do not share your password. Tell us at once if someone leaves your company or you think
-        an account has been misused. Dates shown in the portal are the best information we have and can change.
+        Portal accounts are personal. Do not share your password. Tell us at once if someone leaves your
+        company or you think an account has been misused. Dates shown in the portal are the best information
+        we have and can change.
       </p>
       <h2>Bank details</h2>
       <p>

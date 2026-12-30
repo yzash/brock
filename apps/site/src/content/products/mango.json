@@ -7,9 +7,7 @@
   "featured": true,
   "published": false,
   "summary": "Indian mango in season, picked at the right maturity for the length of the journey.",
-  "origins": [
-    "India"
-  ],
+  "origins": ["India"],
   "grades": [
     {
       "name": "Export grade",
@@ -42,13 +40,9 @@
       ]
     }
   ],
-  "packing": [
-    "TODO"
-  ],
+  "packing": ["TODO"],
   "minimumOrder": "TODO",
-  "loadingPorts": [
-    "TODO"
-  ],
+  "loadingPorts": ["TODO"],
   "hsCode": "0804",
   "photos": []
 }

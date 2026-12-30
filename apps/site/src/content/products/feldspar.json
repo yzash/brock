@@ -7,9 +7,7 @@
   "featured": false,
   "published": false,
   "summary": "Potash and soda feldspar used as a flux in ceramics and glass.",
-  "origins": [
-    "India"
-  ],
+  "origins": ["India"],
   "grades": [
     {
       "name": "Standard",
@@ -47,13 +45,9 @@
       ]
     }
   ],
-  "packing": [
-    "TODO"
-  ],
+  "packing": ["TODO"],
   "minimumOrder": "TODO",
-  "loadingPorts": [
-    "TODO"
-  ],
+  "loadingPorts": ["TODO"],
   "hsCode": "2529",
   "photos": []
 }

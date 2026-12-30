@@ -8,11 +8,15 @@
     "./theme.css": "./src/theme.css",
     "./mark.svg": "./src/mark.svg"
   },
-  "scripts": { "typecheck": "tsc -p ." },
+  "scripts": {
+    "typecheck": "tsc -p ."
+  },
   "dependencies": {
     "@fontsource-variable/geist": "^6.0.1",
     "@fontsource-variable/geist-mono": "^6.0.1",
     "@fontsource/instrument-serif": "^6.0.0"
   },
-  "devDependencies": { "typescript": "~6.0.0" }
+  "devDependencies": {
+    "typescript": "~6.0.0"
+  }
 }

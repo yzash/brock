@@ -7,9 +7,7 @@
   "featured": true,
   "published": false,
   "summary": "Black and white sesame, natural or hulled, for bakery, tahini and oil.",
-  "origins": [
-    "India"
-  ],
+  "origins": ["India"],
   "grades": [
     {
       "name": "White",
@@ -82,13 +80,9 @@
       ]
     }
   ],
-  "packing": [
-    "TODO"
-  ],
+  "packing": ["TODO"],
   "minimumOrder": "TODO",
-  "loadingPorts": [
-    "TODO"
-  ],
+  "loadingPorts": ["TODO"],
   "hsCode": "1207",
   "photos": []
 }

@@ -7,10 +7,7 @@
   "featured": false,
   "published": false,
   "summary": "Ceramic and vitrified tiles, marble slabs and cut stone from the producing districts of Gujarat and Rajasthan.",
-  "origins": [
-    "Gujarat, India",
-    "Rajasthan, India"
-  ],
+  "origins": ["Gujarat, India", "Rajasthan, India"],
   "grades": [
     {
       "name": "Ceramic and vitrified tiles",
@@ -73,13 +70,9 @@
       ]
     }
   ],
-  "packing": [
-    "TODO"
-  ],
+  "packing": ["TODO"],
   "minimumOrder": "TODO",
-  "loadingPorts": [
-    "TODO"
-  ],
+  "loadingPorts": ["TODO"],
   "hsCode": "6802, 6907",
   "photos": []
 }

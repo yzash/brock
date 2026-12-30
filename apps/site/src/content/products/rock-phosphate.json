@@ -7,10 +7,7 @@
   "featured": false,
   "published": false,
   "summary": "Phosphate rock for fertiliser and phosphoric acid production.",
-  "origins": [
-    "India",
-    "Imported"
-  ],
+  "origins": ["India", "Imported"],
   "grades": [
     {
       "name": "Indian",
@@ -83,13 +80,9 @@
       ]
     }
   ],
-  "packing": [
-    "TODO"
-  ],
+  "packing": ["TODO"],
   "minimumOrder": "TODO",
-  "loadingPorts": [
-    "TODO"
-  ],
+  "loadingPorts": ["TODO"],
   "hsCode": "2510",
   "photos": []
 }

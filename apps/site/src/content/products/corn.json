@@ -7,9 +7,7 @@
   "featured": false,
   "published": false,
   "summary": "Yellow maize for feed, starch and food processing.",
-  "origins": [
-    "India"
-  ],
+  "origins": ["India"],
   "grades": [
     {
       "name": "Feed grade",
@@ -72,13 +70,9 @@
       ]
     }
   ],
-  "packing": [
-    "TODO"
-  ],
+  "packing": ["TODO"],
   "minimumOrder": "TODO",
-  "loadingPorts": [
-    "TODO"
-  ],
+  "loadingPorts": ["TODO"],
   "hsCode": "1005",
   "photos": []
 }

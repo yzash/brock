@@ -1,6 +1,14 @@
 import { withSupabase } from '@supabase/server';
 import { z } from 'zod';
-import { callerClient, clientIp, cors, databaseError, HttpError, readBody, respond } from '../_shared/http.ts';
+import {
+  callerClient,
+  clientIp,
+  cors,
+  databaseError,
+  HttpError,
+  readBody,
+  respond,
+} from '../_shared/http.ts';
 
 const Body = z.object({ documentId: z.uuid() });
 const LINK_SECONDS = 60;

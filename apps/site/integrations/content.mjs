@@ -13,7 +13,8 @@ export function outstanding() {
         if (value === 'TODO') fields.push(path);
         else if (value && typeof value === 'object') {
           for (const [key, child] of Object.entries(value)) {
-            const label = child?.parameter ?? (key === 'grades' || key === 'specs' ? '' : (child?.name ?? key));
+            const label =
+              child?.parameter ?? (key === 'grades' || key === 'specs' ? '' : (child?.name ?? key));
             walk(child, [path, label].filter(Boolean).join(' / '));
           }
         }

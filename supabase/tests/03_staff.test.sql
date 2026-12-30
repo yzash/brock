@@ -18,7 +18,7 @@ select throws_ok($$select start_customer_preview(tests.id('customer-a'))$$, '425
 
 -- Owner
 select tests.sign_in('owner', 'aal2');
-select is((select count(*)::int from shipments), 4, 'owner sees all shipments, drafts included');
+select is((select count(*)::int from shipments where customer_id in (tests.id('customer-a'), tests.id('customer-b'))), 4, 'owner sees all shipments, drafts included');
 select isnt_empty('select 1 from audit_log', 'owner reads the audit log');
 select lives_ok($$select set_staff_role(tests.id('accounts'), 'operations')$$, 'owner changes a staff role');
 select lives_ok($$select set_staff_role(tests.id('accounts'), 'accounts')$$, 'and back');

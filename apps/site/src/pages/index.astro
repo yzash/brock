@@ -39,25 +39,27 @@ const mosaic = [
           Solid Strength. <em class="block">Reliable Supply.</em>
         </h1>
         <p class="mt-6 max-w-lg text-lg leading-relaxed">
-          {company.supportingLine} We trade from Gandhidham, Gujarat, and every importer can follow their own shipments
-          online.
+          {company.supportingLine} We trade from Gandhidham, Gujarat, and every importer can follow their own
+          shipments online.
         </p>
         <div class="mt-8 flex flex-wrap gap-3">
-          <a href="/contact/" class="button-dark">Request a quote</a>
-          <a href="/products/" class="button-light">See all products</a>
+          <a href="/contact/" class="button-dark">
+            Request a quote
+          </a>
+          <a href="/products/" class="button-light">
+            See all products
+          </a>
         </div>
       </div>
       <div class="grid grid-cols-3 grid-rows-3 gap-3">
-        {
-          mosaic.map((tile) => (
-            <ProductArt
-              kind={tile.kind}
-              seed={tile.seed}
-              division={tile.division}
-              class={`h-full w-full rounded-card ${tile.class}`}
-            />
-          ))
-        }
+        {mosaic.map((tile) => (
+          <ProductArt
+            kind={tile.kind}
+            seed={tile.seed}
+            division={tile.division}
+            class={`h-full w-full rounded-card ${tile.class}`}
+          />
+        ))}
       </div>
     </div>
   </section>
@@ -65,93 +67,98 @@ const mosaic = [
   <section class="shell mt-16 sm:mt-24">
     <h2 class="sr-only">The company in numbers</h2>
     <dl class="flex flex-wrap gap-x-20 gap-y-8 border-b border-hairline pb-12">
-      {
-        statistics.map(({ value, caption }) => (
-          <div class="flex flex-col-reverse">
-            <dt class="mt-1 text-slate">{caption}</dt>
-            <dd class="text-6xl font-medium tracking-tight tabular-nums sm:text-7xl">{value}</dd>
-          </div>
-        ))
-      }
+      {statistics.map(({ value, caption }) => (
+        <div class="flex flex-col-reverse">
+          <dt class="mt-1 text-slate">{caption}</dt>
+          <dd class="text-6xl font-medium tracking-tight tabular-nums sm:text-7xl">{value}</dd>
+        </div>
+      ))}
     </dl>
   </section>
 
   <section class="shell mt-16 sm:mt-24">
-    <h2 class="display max-w-2xl text-4xl sm:text-6xl">Two divisions, <em>one standard of care.</em></h2>
+    <h2 class="display max-w-2xl text-4xl sm:text-6xl">
+      Two divisions, <em>one standard of care.</em>
+    </h2>
     <div class="mt-10 grid gap-5 md:grid-cols-2">
-      {
-        Object.entries(divisions).map(([key, division]) => (
-          <a href={division.path} class:list={['group rounded-card p-8 sm:p-10', division.tint, division.deep]}>
-            <h3 class="font-display text-4xl group-hover:italic sm:text-5xl">{division.name}</h3>
-            <p class="mt-4 max-w-md text-lg leading-relaxed">{division.summary}</p>
-            <p class="mt-8 leading-relaxed">
-              {products
-                .filter(({ data }) => data.division === key)
-                .slice(0, 9)
-                .map(({ data }) => data.name)
-                .join(', ')}{' and more'}
-            </p>
-            <p class="mt-8 font-medium underline underline-offset-4">Browse {division.name}</p>
-          </a>
-        ))
-      }
+      {Object.entries(divisions).map(([key, division]) => (
+        <a href={division.path} class:list={['group rounded-card p-8 sm:p-10', division.tint, division.deep]}>
+          <h3 class="font-display text-4xl group-hover:italic sm:text-5xl">{division.name}</h3>
+          <p class="mt-4 max-w-md text-lg leading-relaxed">{division.summary}</p>
+          <p class="mt-8 leading-relaxed">
+            {products
+              .filter(({ data }) => data.division === key)
+              .slice(0, 9)
+              .map(({ data }) => data.name)
+              .join(', ')}
+            {' and more'}
+          </p>
+          <p class="mt-8 font-medium underline underline-offset-4">Browse {division.name}</p>
+        </a>
+      ))}
     </div>
   </section>
 
   <section class="shell mt-20 sm:mt-28">
-    <h2 class="display text-4xl sm:text-6xl">A look at <em>what we supply</em></h2>
+    <h2 class="display text-4xl sm:text-6xl">
+      A look at <em>what we supply</em>
+    </h2>
     <div class="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-      {shown.map((product) => <ProductCard {product} />)}
+      {shown.map((product) => (
+        <ProductCard {product} />
+      ))}
     </div>
   </section>
 
-  {
-    facts.registrations.length > 0 && (
-      <section class="shell mt-20">
-        <h2 class="text-slate">Registered with</h2>
-        <ul class="mt-4 flex flex-wrap gap-3">
-          {facts.registrations.map(({ name, number }) => (
-            <li class="rounded-full border border-hairline bg-white px-5 py-2.5">
-              {name}
-              {number && <span class="ml-2 font-mono text-sm text-slate">{number}</span>}
-            </li>
-          ))}
-        </ul>
-      </section>
-    )
-  }
+  {facts.registrations.length > 0 && (
+    <section class="shell mt-20">
+      <h2 class="text-slate">Registered with</h2>
+      <ul class="mt-4 flex flex-wrap gap-3">
+        {facts.registrations.map(({ name, number }) => (
+          <li class="rounded-full border border-hairline bg-white px-5 py-2.5">
+            {name}
+            {number && <span class="ml-2 font-mono text-sm text-slate">{number}</span>}
+          </li>
+        ))}
+      </ul>
+    </section>
+  )}
 
   <section class="shell mt-20 sm:mt-28">
     <div class="grid gap-10 rounded-card bg-linear-to-br from-tide-tint to-leaf-tint p-8 sm:p-14 lg:grid-cols-2">
       <div>
-        <h2 class="display text-4xl sm:text-6xl">Know where your <em>cargo is.</em></h2>
+        <h2 class="display text-4xl sm:text-6xl">
+          Know where your <em>cargo is.</em>
+        </h2>
         <p class="mt-5 max-w-md text-lg leading-relaxed">
-          Customers get a private login. Shipment milestones, ETA, vessel and shipping documents are there at any hour,
-          with no need to call.
+          Customers get a private login. Shipment milestones, ETA, vessel and shipping documents are there at
+          any hour, with no need to call.
         </p>
-        <div class="mt-8"><a href="/customer-portal/" class="button-dark">See how it works</a></div>
+        <div class="mt-8">
+          <a href="/customer-portal/" class="button-dark">
+            See how it works
+          </a>
+        </div>
       </div>
       <ol class="self-center rounded-card bg-white p-6 sm:p-8" aria-label="Example of a shipment timeline">
-        {
-          [
-            ['Stuffing completed', true],
-            ['LEO granted', true],
-            ['Vessel sailed', true],
-            ['Arrived at discharge port', false],
-            ['Delivered', false],
-          ].map(([label, done]) => (
-            <li class="relative flex items-center gap-4 py-3">
-              <span
-                class:list={[
-                  'size-4 shrink-0 rounded-full border-2',
-                  done ? 'border-leaf bg-leaf' : 'border-slate/50 bg-white',
-                ]}
-              />
-              <span class:list={[done ? 'font-medium' : 'text-slate']}>{label}</span>
-              <span class="sr-only">{done ? 'done' : 'to come'}</span>
-            </li>
-          ))
-        }
+        {[
+          ['Stuffing completed', true],
+          ['LEO granted', true],
+          ['Vessel sailed', true],
+          ['Arrived at discharge port', false],
+          ['Delivered', false],
+        ].map(([label, done]) => (
+          <li class="relative flex items-center gap-4 py-3">
+            <span
+              class:list={[
+                'size-4 shrink-0 rounded-full border-2',
+                done ? 'border-leaf bg-leaf' : 'border-slate/50 bg-white',
+              ]}
+            />
+            <span class:list={[done ? 'font-medium' : 'text-slate']}>{label}</span>
+            <span class="sr-only">{done ? 'done' : 'to come'}</span>
+          </li>
+        ))}
       </ol>
     </div>
   </section>

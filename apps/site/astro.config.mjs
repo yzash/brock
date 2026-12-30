@@ -14,7 +14,11 @@ const { env } = process;
 const production = env.SITE_ENV === 'production';
 
 if (production) {
-  for (const name of ['PUBLIC_SUPABASE_URL', 'PUBLIC_SUPABASE_PUBLISHABLE_KEY', 'PUBLIC_TURNSTILE_SITE_KEY']) {
+  for (const name of [
+    'PUBLIC_SUPABASE_URL',
+    'PUBLIC_SUPABASE_PUBLISHABLE_KEY',
+    'PUBLIC_TURNSTILE_SITE_KEY',
+  ]) {
     if (!env[name]) throw new Error(`${name} must be set for a production build`);
   }
 }
@@ -31,6 +35,8 @@ export default defineConfig({
       portalUrl: env.PUBLIC_PORTAL_URL ?? company.portalUrl,
     }),
   ],
+  // Keeps the space between words when a sentence is wrapped over two lines in the source.
+  compressHTML: true,
   // Keeps every script and stylesheet in its own file, so the security policy needs no inline exceptions.
   build: { inlineStylesheets: 'never' },
   vite: { plugins: [tailwindcss()], build: { assetsInlineLimit: 0 } },

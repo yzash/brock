@@ -7,9 +7,7 @@
   "featured": false,
   "published": false,
   "summary": "Dried red chilli, whole with or without stem, sold on colour and heat.",
-  "origins": [
-    "India"
-  ],
+  "origins": ["India"],
   "grades": [
     {
       "name": "Whole",
@@ -82,13 +80,9 @@
       ]
     }
   ],
-  "packing": [
-    "TODO"
-  ],
+  "packing": ["TODO"],
   "minimumOrder": "TODO",
-  "loadingPorts": [
-    "TODO"
-  ],
+  "loadingPorts": ["TODO"],
   "hsCode": "0904",
   "photos": []
 }

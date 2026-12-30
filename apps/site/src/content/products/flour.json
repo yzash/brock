@@ -7,9 +7,7 @@
   "featured": false,
   "published": false,
   "summary": "Milled flours including wheat, millet, maize and gram, packed to order.",
-  "origins": [
-    "India"
-  ],
+  "origins": ["India"],
   "grades": [
     {
       "name": "Wheat",
@@ -132,13 +130,9 @@
       ]
     }
   ],
-  "packing": [
-    "TODO"
-  ],
+  "packing": ["TODO"],
   "minimumOrder": "TODO",
-  "loadingPorts": [
-    "TODO"
-  ],
+  "loadingPorts": ["TODO"],
   "hsCode": "1101, 1102",
   "photos": []
 }

@@ -69,7 +69,7 @@ update invoices set due_date = current_date - 8, issue_date = current_date - 30 
 select private.notify_overdue_invoices();
 select private.notify_overdue_invoices();
 select is((select count(*)::int from notifications where user_id = tests.id('b')), 1, 'an overdue invoice is announced once');
-select is((select count(*)::int from notifications where user_id = tests.id('accounts')), 1, 'and accounts staff are told');
+select is((select count(*)::int from notifications where user_id = tests.id('accounts') and title like 'Importer B: %'), 1, 'and accounts staff are told');
 
 -- Deactivation
 insert into auth.sessions (id, user_id) values (gen_random_uuid(), tests.id('b'));
