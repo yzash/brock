@@ -1,0 +1,84 @@
+-- Shared by every test file. Two importers with a full set of records each, and staff in each role.
+create extension if not exists pgtap with schema extensions;
+set local search_path = public, extensions;
+create schema tests;
+grant usage on schema tests to anon, authenticated;
+
+create function tests.id(name text) returns uuid language sql immutable as $$
+  select md5('fixture:' || name)::uuid
+$$;
+
+create function tests.sign_in(name text, aal text default 'aal1', preview text default null) returns void
+language plpgsql as $$
+begin
+  perform set_config('request.jwt.claims', json_build_object(
+    'sub', tests.id(name), 'role', 'authenticated', 'aal', aal)::text, true);
+  perform set_config('request.headers',
+    case when preview is null then '{}' else json_build_object('x-customer-preview', preview)::text end, true);
+  perform set_config('role', 'authenticated', true);
+end $$;
+
+create function tests.sign_in_anon() returns void language plpgsql as $$
+begin
+  perform set_config('request.jwt.claims', '{"role":"anon"}', true);
+  perform set_config('request.headers', '{}', true);
+  perform set_config('role', 'anon', true);
+end $$;
+
+-- Back to the superuser, for arranging and checking.
+create function tests.admin() returns void language plpgsql as $$
+begin
+  perform set_config('role', 'postgres', true);
+  perform set_config('request.jwt.claims', '', true);
+  perform set_config('request.headers', '{}', true);
+end $$;
+grant execute on all functions in schema tests to anon, authenticated;
+
+insert into auth.users (id, instance_id, aud, role, email, encrypted_password)
+select tests.id(n), '00000000-0000-0000-0000-000000000000', 'authenticated', 'authenticated',
+       n || '@test.example', 'x'
+from unnest(array['owner', 'ops', 'accounts', 'a', 'a2', 'b']) n;
+
+insert into public.customers (id, name, country) values
+  (tests.id('customer-a'), 'Importer A', 'Oman'), (tests.id('customer-b'), 'Importer B', 'Vietnam');
+
+insert into public.profiles (id, email, full_name, role, customer_id, must_change_password)
+select tests.id(n), n || '@test.example', 'User ' || n, r::public.user_role, tests.id(c), false
+from (values ('owner', 'owner', null), ('ops', 'operations', null), ('accounts', 'accounts', null),
+  ('a', 'customer', 'customer-a'), ('a2', 'customer', 'customer-a'), ('b', 'customer', 'customer-b')) v (n, r, c);
+
+do $$
+declare x text;
+begin
+  foreach x in array array['a', 'b'] loop
+    insert into public.shipments (id, reference, customer_id, direction, mode, status, product, quantity, etd, eta)
+    values
+      (tests.id('shipment-' || x), '', tests.id('customer-' || x), 'export', 'container', 'booked', 'Cumin', 20, '2027-01-10', '2027-01-30'),
+      (tests.id('draft-' || x), '', tests.id('customer-' || x), 'export', 'container', 'draft', 'Secret', 20, null, null);
+    insert into public.shipment_internal (shipment_id, supplier_name) values (tests.id('shipment-' || x), 'Supplier');
+    insert into public.containers (shipment_id, container_number) values
+      (tests.id('shipment-' || x), 'ABCU1234567'), (tests.id('draft-' || x), 'ABCU7654321');
+    insert into public.transport_legs (shipment_id, transporter, origin, destination) values
+      (tests.id('shipment-' || x), 'T', 'Unjha', 'Mundra'), (tests.id('draft-' || x), 'T', 'Unjha', 'Mundra');
+    insert into public.eta_revisions (shipment_id, field, reason) values
+      (tests.id('shipment-' || x), 'eta', 'Weather'), (tests.id('draft-' || x), 'eta', 'Weather');
+    insert into storage.objects (bucket_id, name, owner_id, metadata) values
+      ('documents', tests.id('customer-' || x) || '/doc', tests.id('ops')::text, '{"size": 10, "mimetype": "application/pdf"}');
+    insert into public.documents (id, customer_id, shipment_id, type, title, file_name, storage_path, group_id, status, is_customer_visible)
+    values
+      (tests.id('doc-' || x), tests.id('customer-' || x), tests.id('shipment-' || x), 'bill_of_lading', 'Draft B/L', 'bl.pdf', tests.id('customer-' || x) || '/doc', tests.id('doc-' || x), 'awaiting_approval', true),
+      (tests.id('hidden-doc-' || x), tests.id('customer-' || x), tests.id('shipment-' || x), 'other', 'Hidden', 'h.pdf', tests.id('customer-' || x) || '/hidden', tests.id('hidden-doc-' || x), 'final', false),
+      (tests.id('draft-doc-' || x), tests.id('customer-' || x), tests.id('draft-' || x), 'other', 'On draft', 'd.pdf', tests.id('customer-' || x) || '/draft', tests.id('draft-doc-' || x), 'final', true);
+    insert into public.document_access_log (document_id, user_id) values (tests.id('doc-' || x), tests.id(x));
+    insert into public.invoices (id, customer_id, shipment_id, number, issue_date, due_date, currency, amount) values
+      (tests.id('invoice-' || x), tests.id('customer-' || x), tests.id('shipment-' || x), 'INV-' || x, '2027-01-01', '2027-02-01', 'USD', 1000);
+    insert into public.payments (invoice_id, customer_id, paid_on, currency, amount) values
+      (tests.id('invoice-' || x), tests.id('customer-' || x), '2027-01-05', 'USD', 400);
+    insert into public.tickets (id, customer_id, category, subject, created_by) values
+      (tests.id('ticket-' || x), tests.id('customer-' || x), 'other', 'Question', tests.id(x));
+    insert into public.ticket_messages (ticket_id, author_id, author_name, is_staff, body) values
+      (tests.id('ticket-' || x), tests.id(x), 'User', false, 'Hello');
+    insert into public.customer_previews (staff_id, customer_id) values (tests.id('ops'), tests.id('customer-' || x));
+  end loop;
+  insert into public.enquiries (name, company, country, email) values ('N', 'C', 'UAE', 'n@test.example');
+end $$;

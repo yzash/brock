@@ -1,0 +1,6 @@
+pnpm-lock.yaml
+docs/PRD.md
+**/*.gen.ts
+**/database.types.ts
+dist
+.astro

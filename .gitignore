@@ -1,0 +1,15 @@
+node_modules
+dist
+.astro
+.wrangler
+.env
+.env.*
+!.env.example
+supabase/.temp
+supabase/.branches
+supabase/functions/.env
+test-results
+playwright-report
+e2e/.auth
+*.log
+.DS_Store
